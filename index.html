@@ -377,24 +377,31 @@
 
   <section id="hobbies">
     <h2 data-i18n="hobbies_title">Hobbies</h2>
+    <p data-i18n="hobbies_balance">
+      Family life is the counterweight to professional day-to-day and
+      architecture work: my wife and four children — the 17- and 8-year-olds
+      at home, and the two oldest already on their own. When I’m not solving
+      technical challenges or sparring with AI, you’ll likely find me deep in
+      music production and audio routing — or configuring servers in the Home Lab.
+    </p>
     <p data-i18n="hobbies_1">
-      Music has been my hobby for 40 years — keyboards, percussion, vocals —
-      fitted in between work and family. Studio time, iPad music apps (part
-      of the same 5-iPad setup used for hands-on tech testing), standalone
-      grooveboxes and samplers (MPC, SP). In my spare time I build
-      Loopy Pro templates and Koala Sampler SoundSets and share them for free
-      under the TheTemplateDude / TheTemplateDad project — a year-long,
-      self-directed project combining content creation, technical build and
-      publishing into one working whole.
+      Music has been my hobby for 40 years — keyboards, percussion, vocals.
+      Studio time, iPad music apps (part of the same 5-iPad setup used for
+      hands-on tech testing), standalone grooveboxes and samplers (MPC, SP).
+      In my spare time I build Loopy Pro templates and Koala Sampler soundsets
+      and share them for free under the TheTemplateDude / TheTemplateDad
+      project — a year-long, self-directed project combining content creation,
+      technical build and publishing into one working whole.
     </p>
     <p>
       <a href="https://thetemplatedad.com" data-i18n="hobbies_link">→ Visit thetemplatedad.com — my artist profile</a>
     </p>
-    <p data-i18n="hobbies_2">
-      Family life is part of this balance too: my 8-year-old daughter is
-      often right there with me during studio/audio sessions, and I coach my
-      17-year-old through kinetic sports to help keep them active and in
-      shape.
+    <p data-i18n="hobbies_fitness">
+      Several times a week my 17-year-old coaches me and my daughter in
+      calisthenics — so family time also keeps me physically in good shape.
+    </p>
+    <p style="color:var(--text-dim);" data-i18n="hobbies_lab_note">
+      Hands-on technical experiments live in the Home Lab section above.
     </p>
   </section>
 
@@ -546,9 +553,11 @@ const I18N = {
     studying_title: "Studying",
     studying_body: "My current learning focus follows the roles above directly: deepening Azure infrastructure knowledge and expanding into AWS, Infrastructure as Code with Terraform, and modern service management with ITIL 4 — alongside running Microsoft 365 and Google Workspace environments end to end and getting faster/cleaner CI/CD releases with GitHub Actions and Cloudflare. On the AI tooling side, I use GitHub Copilot Pro and Gemini daily (plus other free-tier assistants), and I'm adding Claude to build more robust workflows and dedicated agents for different roles. It's less about collecting certificates and more about staying hands-on — testing new tooling in the home lab on real, working projects and folding what works back into day-to-day practice. Next challenge I'm setting for myself: building small-scale apps to solve my own everyday problems, likely using multiple AI agents in different roles (architect, coder, reviewer) working together rather than a single assistant doing everything.",
     hobbies_title: "Hobbies",
-    hobbies_1: "Music has been my hobby for 40 years — keyboards, percussion, vocals — fitted in between work and family. Studio time, iPad music apps (part of the same 5-iPad setup used for hands-on tech testing), standalone grooveboxes and samplers (MPC, SP). In my spare time I build Loopy Pro templates and Koala Sampler SoundSets and share them for free under the TheTemplateDude / TheTemplateDad project — a year-long, self-directed project combining content creation, technical build and publishing into one working whole.",
+    hobbies_balance: "Family life is the counterweight to professional day-to-day and architecture work: my wife and four children — the 17- and 8-year-olds at home, and the two oldest already on their own. When I’m not solving technical challenges or sparring with AI, you’ll likely find me deep in music production and audio routing — or configuring servers in the Home Lab.",
+    hobbies_1: "Music has been my hobby for 40 years — keyboards, percussion, vocals. Studio time, iPad music apps (part of the same 5-iPad setup used for hands-on tech testing), standalone grooveboxes and samplers (MPC, SP). In my spare time I build Loopy Pro templates and Koala Sampler soundsets and share them for free under the TheTemplateDude / TheTemplateDad project — a year-long, self-directed project combining content creation, technical build and publishing into one working whole.",
     hobbies_link: "→ Visit thetemplatedad.com — my artist profile",
-    hobbies_2: "Family life is part of this balance too: my 8-year-old daughter is often right there with me during studio/audio sessions, and I coach my 17-year-old through kinetic sports to help keep them active and in shape.",
+    hobbies_fitness: "Several times a week my 17-year-old coaches me and my daughter in calisthenics — so family time also keeps me physically in good shape.",
+    hobbies_lab_note: "Hands-on technical experiments live in the Home Lab section above.",
     writing_title: "Writing",
     writing_intro: "Selected LinkedIn articles on AI, DevOps and team leadership. Cover-image collage coming later.",
     a1_title: "302 million tokens — coding, or a whole library?",
@@ -648,9 +657,11 @@ const I18N = {
     studying_title: "Opiskelu",
     studying_body: "Nykyinen oppimisfokus seuraa suoraan yllä olevia rooleja: syvennän Azure-infrastruktuurin osaamista ja laajennan AWS:ään, Infrastructure as Codeen Terraformilla sekä moderniin palvelunhallintaan ITIL 4:llä — samalla kun pyöritän Microsoft 365- ja Google Workspace -ympäristöjä päästä päähän ja teen CI/CD-julkaisuista nopeampia ja siistimpiä GitHub Actionsilla ja Cloudflarella. Tekoälytyökaluissa käytän päivittäin GitHub Copilot Prota ja Geminiä (sekä muita ilmaisia apureita), ja lisään Claudea rakentaakseni vakaampia työnkulkuja ja eri rooleille omia agenteja. Kyse ei ole sertifikaattien keräämisestä vaan käytännön otteesta — testaan uusia työkaluja kotilabrassa oikeissa projekteissa ja siirrän toimivan osaksi arkea. Seuraava haasteeni: pienten sovellusten rakentaminen omiin arjen ongelmiin, todennäköisesti useilla tekoälyagenteilla eri rooleissa (arkkitehti, koodari, reviewer) yhdessä — ei yhdellä apurilla joka tekee kaiken.",
     hobbies_title: "Harrastukset",
-    hobbies_1: "Musiikki on ollut harrastukseni 40 vuotta — koskettimet, lyömäsoittimet, laulu — työn ja perheen väliin. Studiotaikaa, iPad-musiikkisovelluksia (osa samaa 5 iPadin setuppia teknisessä testauksessa), erillisiä grooveboxeja ja samplereita (MPC, SP). Vapaa-ajalla teen Loopy Pro -templateja ja Koala Sampler -SoundSetejä ja jaan niitä ilmaiseksi TheTemplateDude / TheTemplateDad -projektissa — vuoden mittainen, itseohjautuva projekti, jossa sisällöntuotanto, tekninen rakentaminen ja julkaisu muodostavat yhden kokonaisuuden.",
+    hobbies_balance: "Ammatillisen arjen ja arkkitehtuurien vastapainona toimii perhe-elämä. Arkea rytmittävät vaimo sekä neljä lasta — 17- ja 8-vuotiaat kotona, ja kaksi vanhinta jo omillaan. Silloin kun en ratko teknisiä haasteita tai sparraile tekoälyn kanssa, minut löytää todennäköisesti joko uppoutuneena musiikkituotantoon ja audioreitityksiin — tai konfiguroimassa Kotilabran palvelimia.",
+    hobbies_1: "Musiikki on ollut harrastukseni 40 vuotta — koskettimet, lyömäsoittimet, laulu. Studiotaikaa, iPad-musiikkisovelluksia (osa samaa 5 iPadin setuppia teknisessä testauksessa), erillisiä grooveboxeja ja samplereita (MPC, SP). Vapaa-ajalla teen Loopy Pro -templateja ja Koala Sampler -soundsettejä ja jaan niitä ilmaiseksi TheTemplateDude / TheTemplateDad -projektissa — vuoden mittainen, itseohjautuva projekti, jossa sisällöntuotanto, tekninen rakentaminen ja julkaisu muodostavat yhden kokonaisuuden.",
     hobbies_link: "→ Käy thetemplatedad.com — artistiprofiilini",
-    hobbies_2: "Perhe-elämä kuuluu tähän tasapainoon: 8-vuotias tyttäreni on usein mukana studio-/äänisessioissa, ja valmennan 17-vuotiasta kineettisessä urheilussa, jotta hän pysyy aktiivisena ja kunnossa.",
+    hobbies_fitness: "17-vuotiaani valmentaa minua ja tytärtäni calisthenicsissä useita kertoja viikossa — perheaika pitää myös minut fyysisesti hyvässä kunnossa.",
+    hobbies_lab_note: "Käytännön tekniset kokeilut elävät yllä Kotilabra-osiossa.",
     writing_title: "Kirjoitukset",
     writing_intro: "Valikoituja LinkedIn-artikkeleita tekoälystä, DevOpsista ja tiiminjohtamisesta. Kansikuvakollaasi tulossa myöhemmin.",
     a1_title: "302 miljoonaa tokenia — koodausta vai kokonaisen kirjaston?",
