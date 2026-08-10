@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-ancestors 'none'">
 <title>Aki Villa — About</title>
 <meta name="description" content="Aki Villa — Senior IT professional, team lead and hobbyist musician. About, principles, skills, studying focus and hobbies.">
 <style>
@@ -102,7 +103,7 @@
     <div class="eyebrow" data-i18n="eyebrow">// About</div>
     <h1 data-i18n="hero_title">Hi, I'm Aki Villa.</h1>
     <div class="meta">
-      <span data-i18n="meta_location">Klaukkala, Uusimaa, Finland</span>
+      <span data-i18n="meta_location">Uusimaa, Finland</span>
       <span data-i18n="meta_years">27 years in IT</span>
       <span data-i18n="meta_role">Team lead · Senior DevOps &amp; AI workflows</span>
     </div>
@@ -263,13 +264,12 @@
   <section id="homelab">
     <h2 data-i18n="lab_title">The Home Lab</h2>
     <p data-i18n="lab_intro">
-      A continuously evolving lab of 10+ machines (10 PCs, 2 MacBooks and
-      5 iPads) is where I safely break and rebuild infrastructure before it
-      ever touches a production account. I use it as a private sandbox for
-      Terraform and Azure scenarios — provisioning, tearing down and
-      re-running the same patterns until they are boringly reliable — and
-      as the target for deployment pipelines that ship my own apps and
-      published material across several stacks.
+      A continuously evolving multi-machine lab is where I safely break and
+      rebuild infrastructure before it ever touches a production account. I
+      use it as a private sandbox for Terraform and Azure scenarios —
+      provisioning, tearing down and re-running the same patterns until they
+      are boringly reliable — and as the target for deployment pipelines that
+      ship my own apps and published material across several stacks.
     </p>
     <div class="lab-grid">
       <div class="lab-card">
@@ -291,9 +291,9 @@
       <div class="lab-card">
         <h3 data-i18n="lab_c3_title">Hardware footprint</h3>
         <ul>
-          <li data-i18n="lab_c3_1">10 PCs for mixed Windows / Linux workloads</li>
-          <li data-i18n="lab_c3_2">2 MacBooks for cross-platform checks</li>
-          <li data-i18n="lab_c3_3">5 iPads for mobile and publishing workflows</li>
+          <li data-i18n="lab_c3_1">Windows / Linux machines for mixed workloads</li>
+          <li data-i18n="lab_c3_2">Mac hardware for cross-platform checks</li>
+          <li data-i18n="lab_c3_3">Tablets for mobile and publishing workflows</li>
         </ul>
       </div>
       <div class="lab-card">
@@ -311,8 +311,8 @@
         <title data-i18n="lab_svg_title">Home lab: machines to Terraform/Azure and pipelines to apps</title>
         <rect x="20" y="40" width="160" height="140" rx="10" fill="#141416" stroke="#26262A"/>
         <text x="100" y="78" text-anchor="middle" fill="#E8B860" font-family="Segoe UI,sans-serif" font-size="14" font-weight="600" data-i18n="lab_svg_1a">Home Lab</text>
-        <text x="100" y="104" text-anchor="middle" fill="#9A9AA2" font-family="Segoe UI,sans-serif" font-size="12" data-i18n="lab_svg_1b">10+ machines</text>
-        <text x="100" y="124" text-anchor="middle" fill="#9A9AA2" font-family="Segoe UI,sans-serif" font-size="12" data-i18n="lab_svg_1c">PCs · Mac · iPad</text>
+        <text x="100" y="104" text-anchor="middle" fill="#9A9AA2" font-family="Segoe UI,sans-serif" font-size="12" data-i18n="lab_svg_1b">Multi-machine lab</text>
+        <text x="100" y="124" text-anchor="middle" fill="#9A9AA2" font-family="Segoe UI,sans-serif" font-size="12" data-i18n="lab_svg_1c">PC · Mac · tablet</text>
         <text x="100" y="152" text-anchor="middle" fill="#7CE0C6" font-family="JetBrains Mono,monospace" font-size="11" data-i18n="lab_svg_1d">safe break / rebuild</text>
 
         <path d="M180 110 H230" stroke="#7CE0C6" stroke-width="1.5" marker-end="url(#arrow)"/>
@@ -382,26 +382,26 @@
     <h2 data-i18n="hobbies_title">Hobbies</h2>
     <p data-i18n="hobbies_balance">
       Family life is the counterweight to professional day-to-day and
-      architecture work: my wife and four children — the 17- and 8-year-olds
-      at home, and the two oldest already on their own. When I’m not solving
-      technical challenges or sparring with AI, you’ll likely find me deep in
-      music production and audio routing — or configuring servers in the Home Lab.
+      architecture work — kids at home and the rhythm of everyday life keep
+      the balance. When I’m not solving technical challenges or sparring with
+      AI, you’ll likely find me deep in music production and audio routing —
+      or configuring servers in the Home Lab.
     </p>
     <p data-i18n="hobbies_1">
       Music has been my hobby for 40 years — keyboards, percussion, vocals.
-      Studio time, iPad music apps (part of the same 5-iPad setup used for
-      hands-on tech testing), standalone grooveboxes and samplers (MPC, SP).
-      In my spare time I build Loopy Pro templates and Koala Sampler soundsets
-      and share them for free under the TheTemplateDude / TheTemplateDad
-      project — a year-long, self-directed project combining content creation,
-      technical build and publishing into one working whole.
+      Studio time, tablet music apps (also used for hands-on tech testing),
+      standalone grooveboxes and samplers (MPC, SP). In my spare time I build
+      Loopy Pro templates and Koala Sampler soundsets and share them for free
+      under the TheTemplateDude / TheTemplateDad project — a year-long,
+      self-directed project combining content creation, technical build and
+      publishing into one working whole.
     </p>
     <p>
       <a href="https://thetemplatedad.com" data-i18n="hobbies_link">→ Visit thetemplatedad.com — my artist profile</a>
     </p>
     <p data-i18n="hobbies_fitness">
-      Several times a week my 17-year-old coaches me and my daughter in
-      calisthenics — so family time also keeps me physically in good shape.
+      Several times a week family calisthenics sessions keep me physically
+      in good shape — coaching and training together.
     </p>
     <p style="color:var(--text-dim);" data-i18n="hobbies_lab_note">
       Hands-on technical experiments live in the Home Lab section above.
@@ -479,7 +479,7 @@ const I18N = {
     description: "Aki Villa — Senior IT professional, team lead and hobbyist musician. About, principles, skills, studying focus and hobbies.",
     eyebrow: "// About",
     hero_title: "Hi, I'm Aki Villa.",
-    meta_location: "Klaukkala, Uusimaa, Finland",
+    meta_location: "Uusimaa, Finland",
     meta_years: "27 years in IT",
     meta_role: "Team lead · Senior DevOps & AI workflows",
     portrait_alt: "Portrait of Aki Villa",
@@ -525,15 +525,15 @@ const I18N = {
     work5_body: "Built a private system that turns role content and a job description into tailored CV, cover letter, references and interview-prep PDFs. Stack: multi-role Markdown sources, Python generator, local Flask UI, themed PDF via headless Edge/Chrome, EN/FI and plain/standard voice. I own architecture and guardrails; Cursor and coding agents handle iteration. Next step: generalise it so others can reuse the same pattern with their own content.",
     work_confidentiality: "Beyond the examples above, I have broad experience across several technically demanding and sensitive infrastructure projects. I respect my previous employer’s information security, so I do not publish Visma- or customer-specific details publicly. In interviews I’m glad to discuss these cases at a referential level — focusing on my own technical choices, architectural thinking and problem-solving.",
     lab_title: "The Home Lab",
-    lab_intro: "A continuously evolving lab of 10+ machines (10 PCs, 2 MacBooks and 5 iPads) is where I safely break and rebuild infrastructure before it ever touches a production account. I use it as a private sandbox for Terraform and Azure scenarios — provisioning, tearing down and re-running the same patterns until they are boringly reliable — and as the target for deployment pipelines that ship my own apps and published material across several stacks.",
+    lab_intro: "A continuously evolving multi-machine lab is where I safely break and rebuild infrastructure before it ever touches a production account. I use it as a private sandbox for Terraform and Azure scenarios — provisioning, tearing down and re-running the same patterns until they are boringly reliable — and as the target for deployment pipelines that ship my own apps and published material across several stacks.",
     lab_c1_title: "Break-and-test sandbox",
     lab_c1_body: "Terraform-driven Azure experiments, identity and networking trials, and infrastructure changes that are meant to fail fast and recover cleanly — without risking customer environments.",
     lab_c2_title: "Pipelines to real deliverables",
     lab_c2_body: "CI/CD paths from the lab into my own applications and content sites — GitHub Actions, Cloudflare and related tooling — so every experiment has a concrete shipping target.",
     lab_c3_title: "Hardware footprint",
-    lab_c3_1: "10 PCs for mixed Windows / Linux workloads",
-    lab_c3_2: "2 MacBooks for cross-platform checks",
-    lab_c3_3: "5 iPads for mobile and publishing workflows",
+    lab_c3_1: "Windows / Linux machines for mixed workloads",
+    lab_c3_2: "Mac hardware for cross-platform checks",
+    lab_c3_3: "Tablets for mobile and publishing workflows",
     lab_c4_title: "Tech in active use",
     lab_c4_1: "Terraform & Azure (IaC scenarios)",
     lab_c4_2: "GitHub Actions deployment pipelines",
@@ -542,8 +542,8 @@ const I18N = {
     lab_diagram_aria: "Home lab architecture diagram",
     lab_svg_title: "Home lab: machines to Terraform/Azure and pipelines to apps",
     lab_svg_1a: "Home Lab",
-    lab_svg_1b: "10+ machines",
-    lab_svg_1c: "PCs · Mac · iPad",
+    lab_svg_1b: "Multi-machine lab",
+    lab_svg_1c: "PC · Mac · tablet",
     lab_svg_1d: "safe break / rebuild",
     lab_svg_2b: "Azure scenarios",
     lab_svg_3b: "test tenants",
@@ -556,10 +556,10 @@ const I18N = {
     studying_title: "Studying",
     studying_body: "My current learning focus is hands-on practice tied to real targets in the home lab and on my own apps — not certificate collecting for its own sake. On the GitHub side I’m deepening Actions workflows for personal Python projects and this GitHub Pages portfolio (CI/CD into something that actually ships). With Terraform I’m practising Infrastructure as Code toward both local lab resources and cloud (Azure, expanding into AWS), including breaking and safely reconciling state. Azure study follows an AZ-104-oriented path — administration, hybrid-friendly identity patterns I’ve already used in production-style work, and clearer cost/telemetry awareness — without promising specific products until I’ve used them myself. For service management I’m aiming at ITIL 5 (I have not completed an ITIL 4 certification), including how AI tooling fits documentation and change discipline on personal digital products such as audio/MIDI setups and small utilities. Day to day I already use GitHub Copilot Pro and Gemini, and I’m adding Claude for stronger multi-role agent workflows. Certifications I complete when a role needs them; until then the lab and shipped personal pipelines are the proof.",
     hobbies_title: "Hobbies",
-    hobbies_balance: "Family life is the counterweight to professional day-to-day and architecture work: my wife and four children — the 17- and 8-year-olds at home, and the two oldest already on their own. When I’m not solving technical challenges or sparring with AI, you’ll likely find me deep in music production and audio routing — or configuring servers in the Home Lab.",
-    hobbies_1: "Music has been my hobby for 40 years — keyboards, percussion, vocals. Studio time, iPad music apps (part of the same 5-iPad setup used for hands-on tech testing), standalone grooveboxes and samplers (MPC, SP). In my spare time I build Loopy Pro templates and Koala Sampler soundsets and share them for free under the TheTemplateDude / TheTemplateDad project — a year-long, self-directed project combining content creation, technical build and publishing into one working whole.",
+    hobbies_balance: "Family life is the counterweight to professional day-to-day and architecture work — kids at home and the rhythm of everyday life keep the balance. When I’m not solving technical challenges or sparring with AI, you’ll likely find me deep in music production and audio routing — or configuring servers in the Home Lab.",
+    hobbies_1: "Music has been my hobby for 40 years — keyboards, percussion, vocals. Studio time, tablet music apps (also used for hands-on tech testing), standalone grooveboxes and samplers (MPC, SP). In my spare time I build Loopy Pro templates and Koala Sampler soundsets and share them for free under the TheTemplateDude / TheTemplateDad project — a year-long, self-directed project combining content creation, technical build and publishing into one working whole.",
     hobbies_link: "→ Visit thetemplatedad.com — my artist profile",
-    hobbies_fitness: "Several times a week my 17-year-old coaches me and my daughter in calisthenics — so family time also keeps me physically in good shape.",
+    hobbies_fitness: "Several times a week family calisthenics sessions keep me physically in good shape — coaching and training together.",
     hobbies_lab_note: "Hands-on technical experiments live in the Home Lab section above.",
     writing_title: "Writing",
     writing_intro: "Selected LinkedIn articles on AI, DevOps and team leadership. Cover-image collage coming later.",
@@ -583,7 +583,7 @@ const I18N = {
     description: "Aki Villa — Senior IT-ammattilainen, tiiminvetäjä ja harrastajamuusikko. Esittely, periaatteet, osaaminen, opiskelu ja harrastukset.",
     eyebrow: "// Esittely",
     hero_title: "Hei, olen Aki Villa.",
-    meta_location: "Klaukkala, Uusimaa, Suomi",
+    meta_location: "Uusimaa, Suomi",
     meta_years: "27 vuotta IT-alalla",
     meta_role: "Tiiminvetäjä · Senior DevOps & AI-työnkulut",
     portrait_alt: "Aki Villan muotokuva",
@@ -629,15 +629,15 @@ const I18N = {
     work5_body: "Rakensin yksityisen järjestelmän, joka tuottaa roolisisällöstä ja työpaikkailmoituksesta räätälöidyt CV-, saate-, suositus- ja haastatteluprep-PDF:t. Pino: monirooli-Markdown-lähteet, Python-generaattori, paikallinen Flask-käyttöliittymä, teemoitetut PDF:t headless Edge/Chromella, EN/FI sekä selkokieli/standard-ääni. Omistan arkkitehtuurin ja reunaehdot; Cursor ja koodausagentit hoitavat iteraatiota. Seuraava askel: yleistää malli niin, että muut voivat käyttää samaa kaavaa omalla sisällöllään.",
     work_confidentiality: "Yllä olevien esimerkkien lisäksi minulla on laaja kokemus useista teknisesti vaativista ja sensitiivisistä infrahankkeista. Kunnioitan aiemman työnantajani tietoturvaa, minkä vuoksi en avaa Vismaan tai asiakkaisiin liittyviä yksityiskohtia julkisesti. Haastatteluissa keskustelen näistä caseista mielelläni viitteellisesti – keskittyen puhtaasti omiin teknisiin valintoihini, arkkitehtuuriajatteluuni ja ongelmanratkaisuun.",
     lab_title: "Kotilabra",
-    lab_intro: "Jatkuvasti kehittyvä yli 10 koneen labra (10 PC:tä, 2 MacBookia ja 5 iPadia) on paikka, jossa rikon ja rakennan infrastruktuuria turvallisesti ennen kuin se koskee tuotantotiliä. Käytän sitä yksityisenä sandboxina Terraform- ja Azure-skenaarioille — provisionointi, purku ja samojen mallien uudelleenajo kunnes ne ovat tylsän luotettavia — sekä kohteena deployment-putkille, joilla julkaisen omia sovelluksiani ja materiaalia useilla teknologioilla.",
+    lab_intro: "Jatkuvasti kehittyvä monikoneinen labra on paikka, jossa rikon ja rakennan infrastruktuuria turvallisesti ennen kuin se koskee tuotantotiliä. Käytän sitä yksityisenä sandboxina Terraform- ja Azure-skenaarioille — provisionointi, purku ja samojen mallien uudelleenajo kunnes ne ovat tylsän luotettavia — sekä kohteena deployment-putkille, joilla julkaisen omia sovelluksiani ja materiaalia useilla teknologioilla.",
     lab_c1_title: "Break-and-test -sandbox",
     lab_c1_body: "Terraform-vetoisia Azure-kokeiluja, identiteetti- ja verkkokokeita sekä infrastruktuurimuutoksia, joiden on tarkoitus epäonnistua nopeasti ja toipua siististi — ilman asiakasympäristöjen riskiä.",
     lab_c2_title: "Putket oikeisiin toimituksiin",
     lab_c2_body: "CI/CD-polut labrasta omiin sovelluksiin ja sisältösivustoihin — GitHub Actions, Cloudflare ja niihin liittyvät työkalut — jotta jokaisella kokeilulla on konkreettinen julkaisukohde.",
     lab_c3_title: "Laitteisto",
-    lab_c3_1: "10 PC:tä Windows- / Linux-työkuormille",
-    lab_c3_2: "2 MacBookia monialustatarkistuksiin",
-    lab_c3_3: "5 iPadia mobiili- ja julkaisutyönkulkuihin",
+    lab_c3_1: "Windows- / Linux-koneita sekakuormille",
+    lab_c3_2: "Mac-laitteita monialustatarkistuksiin",
+    lab_c3_3: "Tabletit mobiili- ja julkaisutyönkulkuihin",
     lab_c4_title: "Käytössä olevat teknologiat",
     lab_c4_1: "Terraform & Azure (IaC-skenaariot)",
     lab_c4_2: "GitHub Actions -deployment-putket",
@@ -646,8 +646,8 @@ const I18N = {
     lab_diagram_aria: "Kotilabran arkkitehtuurikaavio",
     lab_svg_title: "Kotilabra: koneet → Terraform/Azure ja putket sovelluksiin",
     lab_svg_1a: "Kotilabra",
-    lab_svg_1b: "Yli 10 konetta",
-    lab_svg_1c: "PC · Mac · iPad",
+    lab_svg_1b: "Monikoneinen labra",
+    lab_svg_1c: "PC · Mac · tabletti",
     lab_svg_1d: "turvallinen rikkominen",
     lab_svg_2b: "Azure-skenaariot",
     lab_svg_3b: "testitenantit",
@@ -660,10 +660,10 @@ const I18N = {
     studying_title: "Opiskelu",
     studying_body: "Nykyinen oppimisfokus on käytännön harjoittelua kotilabrassa ja omissa sovelluksissa — ei sertifikaattien keräämistä itseisarvona. GitHubissa syvennän Actions-työnkulkuja omiin Python-projekteihin ja tähän GitHub Pages -portfolioon (CI/CD johonkin, joka oikeasti julkaistaan). Terraformilla harjoittelen Infrastructure as Codea sekä labran paikallisiin resursseihin että pilveen (Azure, laajennus AWS:ään), mukaan lukien tilan rikkominen ja turvallinen korjaus. Azuren opiskelu seuraa AZ-104-suuntaista polkua — hallinta, hybridiystävälliset identiteettimallit joita olen jo käyttänyt tuotantomaisessa työssä, sekä selkeämpi kustannus- ja telemetriatietoisuus — ilman että lupaan tiettyjä tuotteita ennen kuin olen käyttänyt niitä itse. Palvelunhallinnassa tähtään ITIL 5:een (minulla ei ole suoritettua ITIL 4 -sertifikaattia), mukaan lukien miten tekoälytyökalut sopivat dokumentointiin ja muutoshallintaan omissa digitaalisissa tuotteissa, kuten audio-/MIDI-seteissä ja pienissä utiliteeteissa. Arjessa käytän jo GitHub Copilot Prota ja Geminiä, ja lisään Claudea vahvempiin monirooliagenttityönkulkuihin. Sertifikaatit suoritan, kun rooli niitä tarvitsee; siihen asti labra ja julkaistut omat putket ovat näyttö.",
     hobbies_title: "Harrastukset",
-    hobbies_balance: "Ammatillisen arjen ja arkkitehtuurien vastapainona toimii perhe-elämä. Arkea rytmittävät vaimo sekä neljä lasta — 17- ja 8-vuotiaat kotona, ja kaksi vanhinta jo omillaan. Silloin kun en ratko teknisiä haasteita tai sparraile tekoälyn kanssa, minut löytää todennäköisesti joko uppoutuneena musiikkituotantoon ja audioreitityksiin — tai konfiguroimassa Kotilabran palvelimia.",
-    hobbies_1: "Musiikki on ollut harrastukseni 40 vuotta — koskettimet, lyömäsoittimet, laulu. Studiotaikaa, iPad-musiikkisovelluksia (osa samaa 5 iPadin setuppia teknisessä testauksessa), erillisiä grooveboxeja ja samplereita (MPC, SP). Vapaa-ajalla teen Loopy Pro -templateja ja Koala Sampler -soundsettejä ja jaan niitä ilmaiseksi TheTemplateDude / TheTemplateDad -projektissa — vuoden mittainen, itseohjautuva projekti, jossa sisällöntuotanto, tekninen rakentaminen ja julkaisu muodostavat yhden kokonaisuuden.",
+    hobbies_balance: "Ammatillisen arjen ja arkkitehtuurien vastapainona toimii perhe-elämä — lapset kotona ja arjen rytmi pitävät tasapainon. Silloin kun en ratko teknisiä haasteita tai sparraile tekoälyn kanssa, minut löytää todennäköisesti joko uppoutuneena musiikkituotantoon ja audioreitityksiin — tai konfiguroimassa Kotilabran palvelimia.",
+    hobbies_1: "Musiikki on ollut harrastukseni 40 vuotta — koskettimet, lyömäsoittimet, laulu. Studiotaikaa, tablettimusiikkisovelluksia (myös teknisessä testauksessa), erillisiä grooveboxeja ja samplereita (MPC, SP). Vapaa-ajalla teen Loopy Pro -templateja ja Koala Sampler -soundsettejä ja jaan niitä ilmaiseksi TheTemplateDude / TheTemplateDad -projektissa — vuoden mittainen, itseohjautuva projekti, jossa sisällöntuotanto, tekninen rakentaminen ja julkaisu muodostavat yhden kokonaisuuden.",
     hobbies_link: "→ Käy thetemplatedad.com — artistiprofiilini",
-    hobbies_fitness: "17-vuotiaani valmentaa minua ja tytärtäni calisthenicsissä useita kertoja viikossa — perheaika pitää myös minut fyysisesti hyvässä kunnossa.",
+    hobbies_fitness: "Useita kertoja viikossa perheen yhteiset calisthenics-treenit pitävät minut myös fyysisesti hyvässä kunnossa — valmennusta ja harjoittelua yhdessä.",
     hobbies_lab_note: "Käytännön tekniset kokeilut elävät yllä Kotilabra-osiossa.",
     writing_title: "Kirjoitukset",
     writing_intro: "Valikoituja LinkedIn-artikkeleita tekoälystä, DevOpsista ja tiiminjohtamisesta. Kansikuvakollaasi tulossa myöhemmin.",
