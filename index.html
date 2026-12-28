@@ -3,7 +3,6 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-ancestors 'none'">
 <title>Aki Villa — About</title>
 <meta name="description" content="Aki Villa — Senior IT professional, team lead and hobbyist musician. About, principles, skills, studying focus and hobbies.">
 <style>
@@ -103,7 +102,7 @@
     <div class="eyebrow" data-i18n="eyebrow">// About</div>
     <h1 data-i18n="hero_title">Hi, I'm Aki Villa.</h1>
     <div class="meta">
-      <span data-i18n="meta_location">Uusimaa, Finland</span>
+      <span data-i18n="meta_location">Klaukkala, Uusimaa, Finland</span>
       <span data-i18n="meta_years">27 years in IT</span>
       <span data-i18n="meta_role">Team lead · Senior DevOps &amp; AI workflows</span>
     </div>
@@ -162,7 +161,7 @@
   <section id="testimonials">
     <h2 data-i18n="testimonials_title">What colleagues say</h2>
     <p data-i18n="visma_rec">
-      My latest reference from Visma warmly recommends me for demanding
+      An earlier reference from Visma warmly recommends me for demanding
       hands-on expert, architecture, and release work, and also for
       team-lead and manager responsibilities. Fuller references from
       managers, directors, and technical peers are available on request
@@ -184,6 +183,16 @@
 
   <section id="work">
     <h2 data-i18n="work_title">Selected work</h2>
+    <div class="role-card">
+      <h3 data-i18n="work0_title">Pinja Digital — Team Lead / Service Manager (managed cloud)</h3>
+      <p data-i18n="work0_body">
+        From 1 September 2026, Team Lead / Service Manager at Pinja Digital Oy —
+        a four-person cloud team, multiple customer accounts, and partner work
+        with datacenter vendors. Security, patching, backup and vulnerability
+        tickets across Azure, AWS and Google Cloud. The team grew in December
+        2026 with a new cloud specialist.
+      </p>
+    </div>
     <div class="role-card">
       <h3 data-i18n="work1_title">Invoicing platform: performance &amp; reliability turnaround</h3>
       <p data-i18n="work1_body">
@@ -240,36 +249,41 @@
       </p>
     </div>
     <div class="role-card">
-      <h3 data-i18n="work5_title">AI-orchestrated job-application toolkit (jobseeker)</h3>
+      <h3 data-i18n="work5_title">Jobseeker kit generator — from personal use to generic-purpose</h3>
       <p data-i18n="work5_body">
-        Built a private system that turns role content and a job description
-        into tailored CV, cover letter, references and interview-prep PDFs.
-        Stack: multi-role Markdown sources, Python generator, local Flask UI,
-        themed PDF via headless Edge/Chrome, EN/FI and plain/standard voice.
-        I own architecture and guardrails; Cursor and coding agents handle
-        iteration. Next step: generalise it so others can reuse the same
-        pattern with their own content.
+        Evolving a Python/Markdown toolkit that turns role content and a job
+        description into tailored CV, cover letter, references and interview-prep
+        PDFs. Stack: configurable multi-role sources, localhost-only Flask UI,
+        themed PDF via headless Edge/Chrome, EN/FI and plain/standard voice,
+        Windows/macOS/Linux launchers. Security for a local-only tool: binds to
+        127.0.0.1/::1, Markdown includes stay inside the repository, PDF preview
+        limited to the user’s Documents jobseeker folder — documented in the
+        generator README. I own architecture and guardrails; Cursor and coding
+        agents handle iteration. Actively generalising it from personal use into a
+        reusable, generic-purpose kit generator.
       </p>
     </div>
     <p style="color:var(--text-dim); margin-top:16px; max-width:680px;" data-i18n="work_confidentiality">
       Beyond the examples above, I have broad experience across several
       technically demanding and sensitive infrastructure projects. I respect
-      my previous employer’s information security, so I do not publish Visma-
-      or customer-specific details publicly. In interviews I’m glad to discuss
-      these cases at a referential level — focusing on my own technical
-      choices, architectural thinking and problem-solving.
+      my current and previous employers’ information security, so I do not
+      publish Visma-, Pinja- or customer-specific details publicly. In
+      interviews I’m glad to discuss these cases at a referential level —
+      focusing on my own technical choices, architectural thinking and
+      problem-solving.
     </p>
   </section>
 
   <section id="homelab">
     <h2 data-i18n="lab_title">The Home Lab</h2>
     <p data-i18n="lab_intro">
-      A continuously evolving multi-machine lab is where I safely break and
-      rebuild infrastructure before it ever touches a production account. I
-      use it as a private sandbox for Terraform and Azure scenarios —
-      provisioning, tearing down and re-running the same patterns until they
-      are boringly reliable — and as the target for deployment pipelines that
-      ship my own apps and published material across several stacks.
+      A continuously evolving lab of 10+ machines (10 PCs, 2 MacBooks and
+      5 iPads) is where I safely break and rebuild infrastructure before it
+      ever touches a production account. I use it as a private sandbox for
+      Terraform and Azure scenarios — provisioning, tearing down and
+      re-running the same patterns until they are boringly reliable — and
+      as the target for deployment pipelines that ship my own apps and
+      published material across several stacks.
     </p>
     <div class="lab-grid">
       <div class="lab-card">
@@ -291,9 +305,9 @@
       <div class="lab-card">
         <h3 data-i18n="lab_c3_title">Hardware footprint</h3>
         <ul>
-          <li data-i18n="lab_c3_1">Windows / Linux machines for mixed workloads</li>
-          <li data-i18n="lab_c3_2">Mac hardware for cross-platform checks</li>
-          <li data-i18n="lab_c3_3">Tablets for mobile and publishing workflows</li>
+          <li data-i18n="lab_c3_1">10 PCs for mixed Windows / Linux workloads</li>
+          <li data-i18n="lab_c3_2">2 MacBooks for cross-platform checks</li>
+          <li data-i18n="lab_c3_3">5 iPads for mobile and publishing workflows</li>
         </ul>
       </div>
       <div class="lab-card">
@@ -311,8 +325,8 @@
         <title data-i18n="lab_svg_title">Home lab: machines to Terraform/Azure and pipelines to apps</title>
         <rect x="20" y="40" width="160" height="140" rx="10" fill="#141416" stroke="#26262A"/>
         <text x="100" y="78" text-anchor="middle" fill="#E8B860" font-family="Segoe UI,sans-serif" font-size="14" font-weight="600" data-i18n="lab_svg_1a">Home Lab</text>
-        <text x="100" y="104" text-anchor="middle" fill="#9A9AA2" font-family="Segoe UI,sans-serif" font-size="12" data-i18n="lab_svg_1b">Multi-machine lab</text>
-        <text x="100" y="124" text-anchor="middle" fill="#9A9AA2" font-family="Segoe UI,sans-serif" font-size="12" data-i18n="lab_svg_1c">PC · Mac · tablet</text>
+        <text x="100" y="104" text-anchor="middle" fill="#9A9AA2" font-family="Segoe UI,sans-serif" font-size="12" data-i18n="lab_svg_1b">10+ machines</text>
+        <text x="100" y="124" text-anchor="middle" fill="#9A9AA2" font-family="Segoe UI,sans-serif" font-size="12" data-i18n="lab_svg_1c">PCs · Mac · iPad</text>
         <text x="100" y="152" text-anchor="middle" fill="#7CE0C6" font-family="JetBrains Mono,monospace" font-size="11" data-i18n="lab_svg_1d">safe break / rebuild</text>
 
         <path d="M180 110 H230" stroke="#7CE0C6" stroke-width="1.5" marker-end="url(#arrow)"/>
@@ -357,41 +371,32 @@
   <section id="studying">
     <h2 data-i18n="studying_title">Studying</h2>
     <p data-i18n="studying_body">
-      My current learning focus is hands-on practice tied to real targets in
-      the home lab and on my own apps — not certificate collecting for its
-      own sake. On the GitHub side I’m deepening Actions workflows for
-      personal Python projects and this GitHub Pages portfolio (CI/CD into
-      something that actually ships). With Terraform I’m practising
-      Infrastructure as Code toward both local lab resources and cloud
-      (Azure, expanding into AWS), including breaking and safely reconciling
-      state. Azure study follows an AZ-104-oriented path — administration,
-      hybrid-friendly identity patterns I’ve already used in production-style
-      work, and clearer cost/telemetry awareness — without promising specific
-      products until I’ve used them myself. For service management I’m aiming
-      at ITIL 5 (I have not completed an ITIL 4 certification), including how
-      AI tooling fits documentation and change discipline on personal digital
-      products such as audio/MIDI setups and small utilities. Day to day I
-      already use GitHub Copilot Pro and Gemini, and I’m adding Claude for
-      stronger multi-role agent workflows. Certifications I complete when a
-      role needs them; until then the lab and shipped personal pipelines are
-      the proof.
+      My current learning focus follows the roles above directly: deepening
+      Azure infrastructure knowledge and expanding into AWS, Infrastructure
+      as Code with Terraform, and modern service management with ITIL 4 —
+      alongside running Microsoft 365 and Google Workspace environments end
+      to end and getting faster/cleaner CI/CD releases with GitHub Actions
+      and Cloudflare. On the AI tooling side, I use GitHub Copilot Pro and
+      Gemini daily (plus other free-tier assistants), and I'm adding Claude
+      to build more robust workflows and dedicated agents for different
+      roles. It's less about collecting certificates and more about staying
+      hands-on — testing new tooling in the home lab on real, working
+      projects and folding what works back into day-to-day practice. Next
+      challenge I'm setting for myself: building small-scale apps to solve
+      my own everyday problems, likely using multiple AI agents in different
+      roles (architect, coder, reviewer) working together rather than a
+      single assistant doing everything.
     </p>
   </section>
 
   <section id="hobbies">
     <h2 data-i18n="hobbies_title">Hobbies</h2>
-    <p data-i18n="hobbies_balance">
-      Family life is the counterweight to professional day-to-day and
-      architecture work — kids at home and the rhythm of everyday life keep
-      the balance. When I’m not solving technical challenges or sparring with
-      AI, you’ll likely find me deep in music production and audio routing —
-      or configuring servers in the Home Lab.
-    </p>
     <p data-i18n="hobbies_1">
-      Music has been my hobby for 40 years — keyboards, percussion, vocals.
-      Studio time, tablet music apps (also used for hands-on tech testing),
-      standalone grooveboxes and samplers (MPC, SP). In my spare time I build
-      Loopy Pro templates and Koala Sampler soundsets and share them for free
+      Music has been my hobby for 40 years — keyboards, percussion, vocals —
+      fitted in between work and family. Studio time, iPad music apps (part
+      of the same 5-iPad setup used for hands-on tech testing), standalone
+      grooveboxes and samplers (MPC, SP). In my spare time I build
+      Loopy Pro templates and Koala Sampler SoundSets and share them for free
       under the TheTemplateDude / TheTemplateDad project — a year-long,
       self-directed project combining content creation, technical build and
       publishing into one working whole.
@@ -399,12 +404,11 @@
     <p>
       <a href="https://thetemplatedad.com" data-i18n="hobbies_link">→ Visit thetemplatedad.com — my artist profile</a>
     </p>
-    <p data-i18n="hobbies_fitness">
-      Several times a week family calisthenics sessions keep me physically
-      in good shape — coaching and training together.
-    </p>
-    <p style="color:var(--text-dim);" data-i18n="hobbies_lab_note">
-      Hands-on technical experiments live in the Home Lab section above.
+    <p data-i18n="hobbies_2">
+      Family life is part of this balance too: my 8-year-old daughter is
+      often right there with me during studio/audio sessions, and I coach my
+      17-year-old through kinetic sports to help keep them active and in
+      shape.
     </p>
   </section>
 
@@ -479,7 +483,7 @@ const I18N = {
     description: "Aki Villa — Senior IT professional, team lead and hobbyist musician. About, principles, skills, studying focus and hobbies.",
     eyebrow: "// About",
     hero_title: "Hi, I'm Aki Villa.",
-    meta_location: "Uusimaa, Finland",
+    meta_location: "Klaukkala, Uusimaa, Finland",
     meta_years: "27 years in IT",
     meta_role: "Team lead · Senior DevOps & AI workflows",
     portrait_alt: "Portrait of Aki Villa",
@@ -504,7 +508,7 @@ const I18N = {
     p8: "Comfortable bridging legacy and modern environments without letting modernization stall the day-to-day.",
     p9: "Genuine curiosity about technology in general — quick to explore new tools and stacks, and just as glad to learn from future colleagues as to lead them.",
     testimonials_title: "What colleagues say",
-    visma_rec: "My latest reference from Visma warmly recommends me for demanding hands-on expert, architecture, and release work, and also for team-lead and manager responsibilities. Fuller references from managers, directors, and technical peers are available on request as a separate document.",
+    visma_rec: "An earlier reference from Visma warmly recommends me for demanding hands-on expert, architecture, and release work, and also for team-lead and manager responsibilities. Fuller references from managers, directors, and technical peers are available on request as a separate document.",
     testimonials_note: "From peer and team feedback gathered through a structured 1:1 goal-setting and feedback tool used with the team.",
     q1: "“I particularly appreciate how you believed in my potential and provided me with opportunities when others might not.”",
     q2: "“Aki can build the team up with conflict management skills, set a positive atmosphere, and support co-workers in their strengths.”",
@@ -513,6 +517,8 @@ const I18N = {
     q5: "“I received great support and encouragement from Aki. He often remembered to ask how things were going and whether I needed anything.”",
     q6: "“You're a good manager — you've supported me well in everything.”",
     work_title: "Selected work",
+    work0_title: "Pinja Digital — Team Lead / Service Manager (managed cloud)",
+    work0_body: "From 1 September 2026, Team Lead / Service Manager at Pinja Digital Oy — a four-person cloud team, multiple customer accounts, and partner work with datacenter vendors. Security, patching, backup and vulnerability tickets across Azure, AWS and Google Cloud. The team grew in December 2026 with a new cloud specialist.",
     work1_title: "Invoicing platform: performance & reliability turnaround",
     work1_body: "Led the cross-functional response to a high-traffic financial invoicing web application suffering degraded performance under load. Coordinated fixes across application code, network/firewall configuration, and server session routing at the same time, rather than treating it as a single-layer fix. Built a shared measurement framework with the team so improvements could be verified with data, and kept management and customers informed throughout the effort. Result: a significant, measurable improvement in end-user experience and application performance.",
     work2_title: "SDOP toolchain integrations and CI/CD communication automation",
@@ -521,19 +527,19 @@ const I18N = {
     work3_body: "Implemented an authentication-model change for a messaging service running as an Azure resource. I built and configured a new integration that moved the application’s sign-in to a local ADFS service (Active Directory Federation Services). I owned the technical delivery and successfully verified the solution in a test environment. A concrete example of working in hybrid setups and connecting cloud resources to existing identity-management solutions.",
     work4_title: "Large-scale CI/CD architecture reorganisation and migration (Octopus Deploy)",
     work4_body: "Owned technical coordination and delivery for a major CI/CD architecture redesign that successfully moved an entire product family’s release pipelines into their own dedicated Octopus Deploy Space. The work required substantial changes to package management, release configuration and target-server (Tentacle) architecture. To speed delivery I built centralised automation scripts for Tentacle agent registration. I coordinated the cutover across multiple projects and delivery owners, and mentored other teams’ DevOps engineers on the new practices. Outcome: a fully independent, secure release environment for the products, with clearly better control and no customer-visible downtime.",
-    work5_title: "AI-orchestrated job-application toolkit (jobseeker)",
-    work5_body: "Built a private system that turns role content and a job description into tailored CV, cover letter, references and interview-prep PDFs. Stack: multi-role Markdown sources, Python generator, local Flask UI, themed PDF via headless Edge/Chrome, EN/FI and plain/standard voice. I own architecture and guardrails; Cursor and coding agents handle iteration. Next step: generalise it so others can reuse the same pattern with their own content.",
-    work_confidentiality: "Beyond the examples above, I have broad experience across several technically demanding and sensitive infrastructure projects. I respect my previous employer’s information security, so I do not publish Visma- or customer-specific details publicly. In interviews I’m glad to discuss these cases at a referential level — focusing on my own technical choices, architectural thinking and problem-solving.",
+    work5_title: "Jobseeker kit generator — from personal use to generic-purpose",
+    work5_body: "Evolving a Python/Markdown toolkit that turns role content and a job description into tailored CV, cover letter, references and interview-prep PDFs. Stack: configurable multi-role sources, localhost-only Flask UI, themed PDF via headless Edge/Chrome, EN/FI and plain/standard voice, Windows/macOS/Linux launchers. Security for a local-only tool: binds to 127.0.0.1/::1, Markdown includes stay inside the repository, PDF preview limited to the user’s Documents jobseeker folder — documented in the generator README. I own architecture and guardrails; Cursor and coding agents handle iteration. Actively generalising it from personal use into a reusable, generic-purpose kit generator.",
+    work_confidentiality: "Beyond the examples above, I have broad experience across several technically demanding and sensitive infrastructure projects. I respect my current and previous employers’ information security, so I do not publish Visma-, Pinja- or customer-specific details publicly. In interviews I’m glad to discuss these cases at a referential level — focusing on my own technical choices, architectural thinking and problem-solving.",
     lab_title: "The Home Lab",
-    lab_intro: "A continuously evolving multi-machine lab is where I safely break and rebuild infrastructure before it ever touches a production account. I use it as a private sandbox for Terraform and Azure scenarios — provisioning, tearing down and re-running the same patterns until they are boringly reliable — and as the target for deployment pipelines that ship my own apps and published material across several stacks.",
+    lab_intro: "A continuously evolving lab of 10+ machines (10 PCs, 2 MacBooks and 5 iPads) is where I safely break and rebuild infrastructure before it ever touches a production account. I use it as a private sandbox for Terraform and Azure scenarios — provisioning, tearing down and re-running the same patterns until they are boringly reliable — and as the target for deployment pipelines that ship my own apps and published material across several stacks.",
     lab_c1_title: "Break-and-test sandbox",
     lab_c1_body: "Terraform-driven Azure experiments, identity and networking trials, and infrastructure changes that are meant to fail fast and recover cleanly — without risking customer environments.",
     lab_c2_title: "Pipelines to real deliverables",
     lab_c2_body: "CI/CD paths from the lab into my own applications and content sites — GitHub Actions, Cloudflare and related tooling — so every experiment has a concrete shipping target.",
     lab_c3_title: "Hardware footprint",
-    lab_c3_1: "Windows / Linux machines for mixed workloads",
-    lab_c3_2: "Mac hardware for cross-platform checks",
-    lab_c3_3: "Tablets for mobile and publishing workflows",
+    lab_c3_1: "10 PCs for mixed Windows / Linux workloads",
+    lab_c3_2: "2 MacBooks for cross-platform checks",
+    lab_c3_3: "5 iPads for mobile and publishing workflows",
     lab_c4_title: "Tech in active use",
     lab_c4_1: "Terraform & Azure (IaC scenarios)",
     lab_c4_2: "GitHub Actions deployment pipelines",
@@ -542,8 +548,8 @@ const I18N = {
     lab_diagram_aria: "Home lab architecture diagram",
     lab_svg_title: "Home lab: machines to Terraform/Azure and pipelines to apps",
     lab_svg_1a: "Home Lab",
-    lab_svg_1b: "Multi-machine lab",
-    lab_svg_1c: "PC · Mac · tablet",
+    lab_svg_1b: "10+ machines",
+    lab_svg_1c: "PCs · Mac · iPad",
     lab_svg_1d: "safe break / rebuild",
     lab_svg_2b: "Azure scenarios",
     lab_svg_3b: "test tenants",
@@ -554,13 +560,11 @@ const I18N = {
     lab_svg_5c: "into practice",
     lab_caption: "Architecture sketch — lab → Terraform/Azure + pipelines → own apps & material",
     studying_title: "Studying",
-    studying_body: "My current learning focus is hands-on practice tied to real targets in the home lab and on my own apps — not certificate collecting for its own sake. On the GitHub side I’m deepening Actions workflows for personal Python projects and this GitHub Pages portfolio (CI/CD into something that actually ships). With Terraform I’m practising Infrastructure as Code toward both local lab resources and cloud (Azure, expanding into AWS), including breaking and safely reconciling state. Azure study follows an AZ-104-oriented path — administration, hybrid-friendly identity patterns I’ve already used in production-style work, and clearer cost/telemetry awareness — without promising specific products until I’ve used them myself. For service management I’m aiming at ITIL 5 (I have not completed an ITIL 4 certification), including how AI tooling fits documentation and change discipline on personal digital products such as audio/MIDI setups and small utilities. Day to day I already use GitHub Copilot Pro and Gemini, and I’m adding Claude for stronger multi-role agent workflows. Certifications I complete when a role needs them; until then the lab and shipped personal pipelines are the proof.",
+    studying_body: "My current learning focus follows the roles above directly: deepening Azure infrastructure knowledge and expanding into AWS, Infrastructure as Code with Terraform, and modern service management with ITIL 4 — alongside running Microsoft 365 and Google Workspace environments end to end and getting faster/cleaner CI/CD releases with GitHub Actions and Cloudflare. On the AI tooling side, I use GitHub Copilot Pro and Gemini daily (plus other free-tier assistants), and I'm adding Claude to build more robust workflows and dedicated agents for different roles. It's less about collecting certificates and more about staying hands-on — testing new tooling in the home lab on real, working projects and folding what works back into day-to-day practice. Next challenge I'm setting for myself: building small-scale apps to solve my own everyday problems, likely using multiple AI agents in different roles (architect, coder, reviewer) working together rather than a single assistant doing everything.",
     hobbies_title: "Hobbies",
-    hobbies_balance: "Family life is the counterweight to professional day-to-day and architecture work — kids at home and the rhythm of everyday life keep the balance. When I’m not solving technical challenges or sparring with AI, you’ll likely find me deep in music production and audio routing — or configuring servers in the Home Lab.",
-    hobbies_1: "Music has been my hobby for 40 years — keyboards, percussion, vocals. Studio time, tablet music apps (also used for hands-on tech testing), standalone grooveboxes and samplers (MPC, SP). In my spare time I build Loopy Pro templates and Koala Sampler soundsets and share them for free under the TheTemplateDude / TheTemplateDad project — a year-long, self-directed project combining content creation, technical build and publishing into one working whole.",
+    hobbies_1: "Music has been my hobby for 40 years — keyboards, percussion, vocals — fitted in between work and family. Studio time, iPad music apps (part of the same 5-iPad setup used for hands-on tech testing), standalone grooveboxes and samplers (MPC, SP). In my spare time I build Loopy Pro templates and Koala Sampler SoundSets and share them for free under the TheTemplateDude / TheTemplateDad project — a year-long, self-directed project combining content creation, technical build and publishing into one working whole.",
     hobbies_link: "→ Visit thetemplatedad.com — my artist profile",
-    hobbies_fitness: "Several times a week family calisthenics sessions keep me physically in good shape — coaching and training together.",
-    hobbies_lab_note: "Hands-on technical experiments live in the Home Lab section above.",
+    hobbies_2: "Family life is part of this balance too: my 8-year-old daughter is often right there with me during studio/audio sessions, and I coach my 17-year-old through kinetic sports to help keep them active and in shape.",
     writing_title: "Writing",
     writing_intro: "Selected LinkedIn articles on AI, DevOps and team leadership. Cover-image collage coming later.",
     a1_title: "302 million tokens — coding, or a whole library?",
@@ -583,7 +587,7 @@ const I18N = {
     description: "Aki Villa — Senior IT-ammattilainen, tiiminvetäjä ja harrastajamuusikko. Esittely, periaatteet, osaaminen, opiskelu ja harrastukset.",
     eyebrow: "// Esittely",
     hero_title: "Hei, olen Aki Villa.",
-    meta_location: "Uusimaa, Suomi",
+    meta_location: "Klaukkala, Uusimaa, Suomi",
     meta_years: "27 vuotta IT-alalla",
     meta_role: "Tiiminvetäjä · Senior DevOps & AI-työnkulut",
     portrait_alt: "Aki Villan muotokuva",
@@ -608,7 +612,7 @@ const I18N = {
     p8: "Legacy- ja modernien ympäristöjen siltaaminen ilman, että modernisointi pysäyttää päivittäisen työn.",
     p9: "Aito uteliaisuus teknologiaa kohtaan — uudet työkalut ja pinot kiinnostavat, ja opin mielelläni tulevilta kollegoilta yhtä lailla kuin johdan heitä.",
     testimonials_title: "Mitä kollegat sanovat",
-    visma_rec: "Visman tuorein suositus koskee vaativaa käytännön asiantuntija-, arkkitehtuuri- ja julkaisutyötä sekä tiiminvetäjä- ja esihenkilövastuita. Tarkemmat suositukset esimiehiltä, johtajilta ja teknisiltä kollegoilta saatavilla pyydettäessä erillisenä dokumenttina.",
+    visma_rec: "Aiempi suositus Vismalta koskee vaativaa käytännön asiantuntija-, arkkitehtuuri- ja julkaisutyötä sekä tiiminvetäjä- ja esihenkilövastuita. Tarkemmat suositukset esimiehiltä, johtajilta ja teknisiltä kollegoilta saatavilla pyydettäessä erillisenä dokumenttina.",
     testimonials_note: "Vertais- ja tiimipalaute kerätty strukturoidulla 1:1-tavoite- ja palautetyökalulla tiimin kanssa.",
     q1: "“Arvostan erityisesti sitä, että uskoit potentiaaliini ja annoit minulle mahdollisuuksia, joita muut eivät ehkä olisi tarjonneet.”",
     q2: "“Aki osaa rakentaa tiimiä konfliktinhallinnalla, luoda myönteisen ilmapiirin ja tukea työkavereita heidän vahvuuksissaan.”",
@@ -617,6 +621,8 @@ const I18N = {
     q5: "“Sain hyvin tukea ja kannustusta Akilta. Hän muisti usein kysyä miten menee ja tarvitsenko jotain.”",
     q6: "“Olet hyvä esihenkilö, olet tukenut hyvin kaikissa asioissa.”",
     work_title: "Valittuja töitä",
+    work0_title: "Pinja Digital — Team Lead / Service Manager (hallitut pilvipalvelut)",
+    work0_body: "1.9.2026 alkaen Team Lead / Service Manager Pinja Digital Oy:ssä: neljän hengen cloud-tiimi, useita asiakkuuksia ja yhteistyö konesalitoimittajien kanssa. Tiketit tietoturvaan, päivityksiin, varmistuksiin ja haavoittuvuuksiin Azure-, AWS- ja Google Cloud -ympäristöissä. Tiimi vahvistui joulukuussa 2026 uudella cloud specialistilla.",
     work1_title: "Laskutusalusta: suorituskyvyn ja luotettavuuden käänne",
     work1_body: "Johdin monialaista vastetta korkealiikenteiseen taloudelliseen laskutusweb-sovellukseen, jonka suorituskyky heikkeni kuormassa. Korjaukset sovittiin yhtä aikaa sovelluskoodiin, verkko-/palomuurikonfiguraatioon ja palvelimen istuntoreititykseen — ei yksitasoisena korjauksena. Rakensin tiimin kanssa yhteisen mittarikehikon, jotta parannukset voitiin todentaa datalla, ja pidin johdon sekä asiakkaat ajan tasalla. Tulos: merkittävä, mitattava parannus loppukäyttäjäkokemukseen ja sovelluksen suorituskykyyn.",
     work2_title: "SDOP-työkaluketjun integraatiot ja CI/CD-viestinnän automatisointi",
@@ -625,19 +631,19 @@ const I18N = {
     work3_body: "Toteutin Azuressa resurssina ajettavaan viestipalvelusovellukseen autentikointimallin muutoksen. Rakensin ja konfiguroin sovellukseen uuden integraation, joka siirsi sen tunnistautumisen käyttämään paikallista ADFS-palvelua (Active Directory Federation Services). Hoidin teknisen toteutuksen ja todennin ratkaisun toimivuuden onnistuneesti testiympäristössä. Tämä projekti on konkreettinen esimerkki kyvystäni työskennellä hybridiympäristöissä ja yhdistää pilvipohjaisia resursseja olemassa oleviin identiteetinhallinnan ratkaisuihin.",
     work4_title: "Laajan CI/CD-arkkitehtuurin uudelleenjärjestely ja migraatio (Octopus Deploy)",
     work4_body: "Vastasin teknisestä koordinoinnista ja toteutuksesta mittavassa CI/CD-arkkitehtuurin uudistuksessa, jonka lopputulemana siirsimme kokonaisen tuoteperheen julkaisuputket onnistuneesti omaan, dedikoituun työtilaansa (Space) Octopus Deployssa. Hanke vaati merkittäviä muutoksia pakettien hallintaan, julkaisukonfiguraatioihin sekä kohdepalvelimien (Tentacle) arkkitehtuuriin. Työn tehostamiseksi kehitin keskitetyt automaatioskriptit Tentacle-agenttien rekisteröintiin. Koordinoin muutoksen läpiviennin usean eri projektin ja toimitusvastaavan kanssa, ja mentoroin samalla muiden tiimien DevOps-kehittäjiä uusien käytäntöjen omaksumisessa. Lopputuloksena saavutimme tuotteille oman, täysin itsenäisen ja turvallisen julkaisuympäristön, joka paransi hallittavuutta merkittävästi ilman asiakkaille näkyviä käyttökatkoja.",
-    work5_title: "Tekoälyorkestroitu työnhakutyökalu (jobseeker)",
-    work5_body: "Rakensin yksityisen järjestelmän, joka tuottaa roolisisällöstä ja työpaikkailmoituksesta räätälöidyt CV-, saate-, suositus- ja haastatteluprep-PDF:t. Pino: monirooli-Markdown-lähteet, Python-generaattori, paikallinen Flask-käyttöliittymä, teemoitetut PDF:t headless Edge/Chromella, EN/FI sekä selkokieli/standard-ääni. Omistan arkkitehtuurin ja reunaehdot; Cursor ja koodausagentit hoitavat iteraatiota. Seuraava askel: yleistää malli niin, että muut voivat käyttää samaa kaavaa omalla sisällöllään.",
-    work_confidentiality: "Yllä olevien esimerkkien lisäksi minulla on laaja kokemus useista teknisesti vaativista ja sensitiivisistä infrahankkeista. Kunnioitan aiemman työnantajani tietoturvaa, minkä vuoksi en avaa Vismaan tai asiakkaisiin liittyviä yksityiskohtia julkisesti. Haastatteluissa keskustelen näistä caseista mielelläni viitteellisesti – keskittyen puhtaasti omiin teknisiin valintoihini, arkkitehtuuriajatteluuni ja ongelmanratkaisuun.",
+    work5_title: "Jobseeker-pakettigeneraattori — henkilökohtaisesta yleiskäyttöiseksi",
+    work5_body: "Kehitän Python/Markdown-työkalua, joka tuottaa roolisisällöstä ja työpaikkailmoituksesta räätälöidyt CV-, saate-, suositus- ja haastatteluprep-PDF:t. Pino: konfiguroitavat moniroolilähteet, vain localhostiin sidottu Flask-UI, teemoitetut PDF:t headless Edge/Chromella, EN/FI sekä selkokieli/standard-ääni, Windows-/macOS-/Linux-käynnistimet. Tietoturva paikallistyökaluna: kuuntelu 127.0.0.1/::1, Markdown-includet vain repun sisällä, PDF-esikatselu rajoitettu käyttäjän Documents/jobseeker -kansioon — dokumentoitu generaattorin README:ssa. Omistan arkkitehtuurin ja reunaehdot; Cursor ja koodausagentit hoitavat iteraatiota. Yleistän sitä aktiivisesti henkilökohtaisesta käytöstä uudelleenkäytettäväksi, yleiskäyttöiseksi pakettigeneraattoriksi.",
+    work_confidentiality: "Yllä olevien esimerkkien lisäksi minulla on laaja kokemus useista teknisesti vaativista ja sensitiivisistä infrahankkeista. Kunnioitan nykyisen ja aiemman työnantajani tietoturvaa, enkä avaa Vismaan, Pinjaan tai asiakkaisiin liittyviä yksityiskohtia julkisesti. Haastatteluissa keskustelen näistä caseista mielelläni viitteellisesti – keskittyen omiin teknisiin valintoihini, arkkitehtuuriajatteluuni ja ongelmanratkaisuun.",
     lab_title: "Kotilabra",
-    lab_intro: "Jatkuvasti kehittyvä monikoneinen labra on paikka, jossa rikon ja rakennan infrastruktuuria turvallisesti ennen kuin se koskee tuotantotiliä. Käytän sitä yksityisenä sandboxina Terraform- ja Azure-skenaarioille — provisionointi, purku ja samojen mallien uudelleenajo kunnes ne ovat tylsän luotettavia — sekä kohteena deployment-putkille, joilla julkaisen omia sovelluksiani ja materiaalia useilla teknologioilla.",
+    lab_intro: "Jatkuvasti kehittyvä yli 10 koneen labra (10 PC:tä, 2 MacBookia ja 5 iPadia) on paikka, jossa rikon ja rakennan infrastruktuuria turvallisesti ennen kuin se koskee tuotantotiliä. Käytän sitä yksityisenä sandboxina Terraform- ja Azure-skenaarioille — provisionointi, purku ja samojen mallien uudelleenajo kunnes ne ovat tylsän luotettavia — sekä kohteena deployment-putkille, joilla julkaisen omia sovelluksiani ja materiaalia useilla teknologioilla.",
     lab_c1_title: "Break-and-test -sandbox",
     lab_c1_body: "Terraform-vetoisia Azure-kokeiluja, identiteetti- ja verkkokokeita sekä infrastruktuurimuutoksia, joiden on tarkoitus epäonnistua nopeasti ja toipua siististi — ilman asiakasympäristöjen riskiä.",
     lab_c2_title: "Putket oikeisiin toimituksiin",
     lab_c2_body: "CI/CD-polut labrasta omiin sovelluksiin ja sisältösivustoihin — GitHub Actions, Cloudflare ja niihin liittyvät työkalut — jotta jokaisella kokeilulla on konkreettinen julkaisukohde.",
     lab_c3_title: "Laitteisto",
-    lab_c3_1: "Windows- / Linux-koneita sekakuormille",
-    lab_c3_2: "Mac-laitteita monialustatarkistuksiin",
-    lab_c3_3: "Tabletit mobiili- ja julkaisutyönkulkuihin",
+    lab_c3_1: "10 PC:tä Windows- / Linux-työkuormille",
+    lab_c3_2: "2 MacBookia monialustatarkistuksiin",
+    lab_c3_3: "5 iPadia mobiili- ja julkaisutyönkulkuihin",
     lab_c4_title: "Käytössä olevat teknologiat",
     lab_c4_1: "Terraform & Azure (IaC-skenaariot)",
     lab_c4_2: "GitHub Actions -deployment-putket",
@@ -646,8 +652,8 @@ const I18N = {
     lab_diagram_aria: "Kotilabran arkkitehtuurikaavio",
     lab_svg_title: "Kotilabra: koneet → Terraform/Azure ja putket sovelluksiin",
     lab_svg_1a: "Kotilabra",
-    lab_svg_1b: "Monikoneinen labra",
-    lab_svg_1c: "PC · Mac · tabletti",
+    lab_svg_1b: "Yli 10 konetta",
+    lab_svg_1c: "PC · Mac · iPad",
     lab_svg_1d: "turvallinen rikkominen",
     lab_svg_2b: "Azure-skenaariot",
     lab_svg_3b: "testitenantit",
@@ -658,13 +664,11 @@ const I18N = {
     lab_svg_5c: "käytäntöön",
     lab_caption: "Arkkitehtuuriluonnos — labra → Terraform/Azure + putket → omat sovellukset & materiaali",
     studying_title: "Opiskelu",
-    studying_body: "Nykyinen oppimisfokus on käytännön harjoittelua kotilabrassa ja omissa sovelluksissa — ei sertifikaattien keräämistä itseisarvona. GitHubissa syvennän Actions-työnkulkuja omiin Python-projekteihin ja tähän GitHub Pages -portfolioon (CI/CD johonkin, joka oikeasti julkaistaan). Terraformilla harjoittelen Infrastructure as Codea sekä labran paikallisiin resursseihin että pilveen (Azure, laajennus AWS:ään), mukaan lukien tilan rikkominen ja turvallinen korjaus. Azuren opiskelu seuraa AZ-104-suuntaista polkua — hallinta, hybridiystävälliset identiteettimallit joita olen jo käyttänyt tuotantomaisessa työssä, sekä selkeämpi kustannus- ja telemetriatietoisuus — ilman että lupaan tiettyjä tuotteita ennen kuin olen käyttänyt niitä itse. Palvelunhallinnassa tähtään ITIL 5:een (minulla ei ole suoritettua ITIL 4 -sertifikaattia), mukaan lukien miten tekoälytyökalut sopivat dokumentointiin ja muutoshallintaan omissa digitaalisissa tuotteissa, kuten audio-/MIDI-seteissä ja pienissä utiliteeteissa. Arjessa käytän jo GitHub Copilot Prota ja Geminiä, ja lisään Claudea vahvempiin monirooliagenttityönkulkuihin. Sertifikaatit suoritan, kun rooli niitä tarvitsee; siihen asti labra ja julkaistut omat putket ovat näyttö.",
+    studying_body: "Nykyinen oppimisfokus seuraa suoraan yllä olevia rooleja: syvennän Azure-infrastruktuurin osaamista ja laajennan AWS:ään, Infrastructure as Codeen Terraformilla sekä moderniin palvelunhallintaan ITIL 4:llä — samalla kun pyöritän Microsoft 365- ja Google Workspace -ympäristöjä päästä päähän ja teen CI/CD-julkaisuista nopeampia ja siistimpiä GitHub Actionsilla ja Cloudflarella. Tekoälytyökaluissa käytän päivittäin GitHub Copilot Prota ja Geminiä (sekä muita ilmaisia apureita), ja lisään Claudea rakentaakseni vakaampia työnkulkuja ja eri rooleille omia agenteja. Kyse ei ole sertifikaattien keräämisestä vaan käytännön otteesta — testaan uusia työkaluja kotilabrassa oikeissa projekteissa ja siirrän toimivan osaksi arkea. Seuraava haasteeni: pienten sovellusten rakentaminen omiin arjen ongelmiin, todennäköisesti useilla tekoälyagenteilla eri rooleissa (arkkitehti, koodari, reviewer) yhdessä — ei yhdellä apurilla joka tekee kaiken.",
     hobbies_title: "Harrastukset",
-    hobbies_balance: "Ammatillisen arjen ja arkkitehtuurien vastapainona toimii perhe-elämä — lapset kotona ja arjen rytmi pitävät tasapainon. Silloin kun en ratko teknisiä haasteita tai sparraile tekoälyn kanssa, minut löytää todennäköisesti joko uppoutuneena musiikkituotantoon ja audioreitityksiin — tai konfiguroimassa Kotilabran palvelimia.",
-    hobbies_1: "Musiikki on ollut harrastukseni 40 vuotta — koskettimet, lyömäsoittimet, laulu. Studiotaikaa, tablettimusiikkisovelluksia (myös teknisessä testauksessa), erillisiä grooveboxeja ja samplereita (MPC, SP). Vapaa-ajalla teen Loopy Pro -templateja ja Koala Sampler -soundsettejä ja jaan niitä ilmaiseksi TheTemplateDude / TheTemplateDad -projektissa — vuoden mittainen, itseohjautuva projekti, jossa sisällöntuotanto, tekninen rakentaminen ja julkaisu muodostavat yhden kokonaisuuden.",
+    hobbies_1: "Musiikki on ollut harrastukseni 40 vuotta — koskettimet, lyömäsoittimet, laulu — työn ja perheen väliin. Studiotaikaa, iPad-musiikkisovelluksia (osa samaa 5 iPadin setuppia teknisessä testauksessa), erillisiä grooveboxeja ja samplereita (MPC, SP). Vapaa-ajalla teen Loopy Pro -templateja ja Koala Sampler -SoundSetejä ja jaan niitä ilmaiseksi TheTemplateDude / TheTemplateDad -projektissa — vuoden mittainen, itseohjautuva projekti, jossa sisällöntuotanto, tekninen rakentaminen ja julkaisu muodostavat yhden kokonaisuuden.",
     hobbies_link: "→ Käy thetemplatedad.com — artistiprofiilini",
-    hobbies_fitness: "Useita kertoja viikossa perheen yhteiset calisthenics-treenit pitävät minut myös fyysisesti hyvässä kunnossa — valmennusta ja harjoittelua yhdessä.",
-    hobbies_lab_note: "Käytännön tekniset kokeilut elävät yllä Kotilabra-osiossa.",
+    hobbies_2: "Perhe-elämä kuuluu tähän tasapainoon: 8-vuotias tyttäreni on usein mukana studio-/äänisessioissa, ja valmennan 17-vuotiasta kineettisessä urheilussa, jotta hän pysyy aktiivisena ja kunnossa.",
     writing_title: "Kirjoitukset",
     writing_intro: "Valikoituja LinkedIn-artikkeleita tekoälystä, DevOpsista ja tiiminjohtamisesta. Kansikuvakollaasi tulossa myöhemmin.",
     a1_title: "302 miljoonaa tokenia — koodausta vai kokonaisen kirjaston?",
