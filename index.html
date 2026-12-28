@@ -154,7 +154,7 @@
       <li data-i18n="p4">Pragmatic, evidence-based delivery leadership: dependency transparency and predictable execution.</li>
       <li data-i18n="p5">20+ years leading and mentoring cross-functional engineering teams in English-first, multicultural environments.</li>
       <li data-i18n="p6">Human-first leadership style: psychological safety, growth-oriented 1:1s, coaching from junior to senior levels.</li>
-      <li data-i18n="p7">AI-assisted development as part of daily work — GitHub Copilot, GitHub Actions and Cloudflare for efficient, modern CI/CD.</li>
+      <li data-i18n="p7">AI-assisted engineering every day — daily Claude for repeatable workflows (analysis, documentation, delivery prep); Cursor Pro and coding agents on shipped side projects (jobseeker kit, portfolio, lab tooling) with clear ownership of architecture and review; GitHub Copilot and Gemini in the IDE where they help.</li>
       <li data-i18n="p8">Comfortable bridging legacy and modern environments without letting modernization stall the day-to-day.</li>
       <li data-i18n="p9">Genuine curiosity about technology in general — quick to explore new tools and stacks, and just as glad to learn from future colleagues as to lead them.</li>
       <li data-i18n="p10">AI-assisted service and ticket work — daily Claude for triage, prioritisation and vulnerability assessment from prior tickets and new context; Cursor Pro in the home lab for deeper workflow experiments when dozens of items run in parallel.</li>
@@ -266,9 +266,10 @@
         Windows/macOS/Linux launchers. Security for a local-only tool: binds to
         127.0.0.1/::1, Markdown includes stay inside the repository, PDF preview
         limited to the user’s Documents jobseeker folder — documented in the
-        generator README. I own architecture and guardrails; Cursor and coding
-        agents handle iteration. Actively generalising it from personal use into a
-        reusable, generic-purpose kit generator.
+        generator README. I own architecture and guardrails; Claude for workflow
+        and content structure, Cursor and coding agents for implementation.
+        Actively generalising it from personal use into a reusable,
+        generic-purpose kit generator.
       </p>
     </div>
     <p style="color:var(--text-dim); margin-top:16px; max-width:680px;" data-i18n="work_confidentiality">
@@ -324,7 +325,7 @@
           <li data-i18n="lab_c4_1">Terraform &amp; Azure (IaC scenarios)</li>
           <li data-i18n="lab_c4_2">GitHub Actions deployment pipelines</li>
           <li data-i18n="lab_c4_3">Cloudflare, Microsoft 365, Google Workspace</li>
-          <li data-i18n="lab_c4_4">AI-assisted build &amp; review workflows</li>
+          <li data-i18n="lab_c4_4">Claude workflows &amp; Cursor/agent builds on real projects</li>
         </ul>
       </div>
     </div>
@@ -384,16 +385,15 @@
       as Code with Terraform, and modern service management with ITIL 4 —
       alongside running Microsoft 365 and Google Workspace environments end
       to end and getting faster/cleaner CI/CD releases with GitHub Actions
-      and Cloudflare. On the AI tooling side, I use GitHub Copilot Pro and
-      Gemini daily (plus other free-tier assistants), and I'm adding Claude
-      to build more robust workflows and dedicated agents for different
-      roles. It's less about collecting certificates and more about staying
-      hands-on — testing new tooling in the home lab on real, working
-      projects and folding what works back into day-to-day practice. Next
-      challenge I'm setting for myself: building small-scale apps to solve
-      my own everyday problems, likely using multiple AI agents in different
-      roles (architect, coder, reviewer) working together rather than a
-      single assistant doing everything.
+      and Cloudflare. AI is central, not a side note: daily Claude for
+      repeatable workflows; Cursor Pro and coding agents on concrete projects
+      in the home lab and public repos — the jobseeker kit, this portfolio,
+      lab utilities — with me owning architecture, boundaries and review.
+      GitHub Copilot Pro and Gemini in the IDE where they help. Less
+      certificate collecting, more shipping and folding what works into
+      day-job triage and delivery. Next stretch: more multi-agent patterns
+      (architect, implementer, reviewer) on small apps that solve real
+      everyday problems.
     </p>
   </section>
 
@@ -512,7 +512,7 @@ const I18N = {
     p4: "Pragmatic, evidence-based delivery leadership: dependency transparency and predictable execution.",
     p5: "20+ years leading and mentoring cross-functional engineering teams in English-first, multicultural environments.",
     p6: "Human-first leadership style: psychological safety, growth-oriented 1:1s, coaching from junior to senior levels.",
-    p7: "AI-assisted development as part of daily work — GitHub Copilot, GitHub Actions and Cloudflare for efficient, modern CI/CD.",
+    p7: "AI-assisted engineering every day — daily Claude for repeatable workflows (analysis, documentation, delivery prep); Cursor Pro and coding agents on shipped side projects (jobseeker kit, portfolio, lab tooling) with clear ownership of architecture and review; GitHub Copilot and Gemini in the IDE where they help.",
     p8: "Comfortable bridging legacy and modern environments without letting modernization stall the day-to-day.",
     p9: "Genuine curiosity about technology in general — quick to explore new tools and stacks, and just as glad to learn from future colleagues as to lead them.",
     p10: "AI-assisted service and ticket work — daily Claude for triage, prioritisation and vulnerability assessment from prior tickets and new context; Cursor Pro in the home lab for deeper workflow experiments when dozens of items run in parallel.",
@@ -537,7 +537,7 @@ const I18N = {
     work4_title: "Large-scale CI/CD architecture reorganisation and migration (Octopus Deploy)",
     work4_body: "Owned technical coordination and delivery for a major CI/CD architecture redesign that successfully moved an entire product family’s release pipelines into their own dedicated Octopus Deploy Space. The work required substantial changes to package management, release configuration and target-server (Tentacle) architecture. To speed delivery I built centralised automation scripts for Tentacle agent registration. I coordinated the cutover across multiple projects and delivery owners, and mentored other teams’ DevOps engineers on the new practices. Outcome: a fully independent, secure release environment for the products, with clearly better control and no customer-visible downtime.",
     work5_title: "Jobseeker kit generator — from personal use to generic-purpose",
-    work5_body: "Evolving a Python/Markdown toolkit that turns role content and a job description into tailored CV, cover letter, references and interview-prep PDFs. Stack: configurable multi-role sources, localhost-only Flask UI, themed PDF via headless Edge/Chrome, EN/FI and plain/standard voice, Windows/macOS/Linux launchers. Security for a local-only tool: binds to 127.0.0.1/::1, Markdown includes stay inside the repository, PDF preview limited to the user’s Documents jobseeker folder — documented in the generator README. I own architecture and guardrails; Cursor and coding agents handle iteration. Actively generalising it from personal use into a reusable, generic-purpose kit generator.",
+    work5_body: "Evolving a Python/Markdown toolkit that turns role content and a job description into tailored CV, cover letter, references and interview-prep PDFs. Stack: configurable multi-role sources, localhost-only Flask UI, themed PDF via headless Edge/Chrome, EN/FI and plain/standard voice, Windows/macOS/Linux launchers. Security for a local-only tool: binds to 127.0.0.1/::1, Markdown includes stay inside the repository, PDF preview limited to the user’s Documents jobseeker folder — documented in the generator README. I own architecture and guardrails; Claude for workflow and content structure, Cursor and coding agents for implementation. Actively generalising it from personal use into a reusable, generic-purpose kit generator.",
     work_confidentiality: "Beyond the examples above, I have broad experience across several technically demanding and sensitive infrastructure projects. I respect my current and previous employers’ information security, so I do not publish Visma-, Pinja- or customer-specific details publicly. In interviews I’m glad to discuss these cases at a referential level — focusing on my own technical choices, architectural thinking and problem-solving.",
     lab_title: "The Home Lab",
     lab_intro: "A continuously evolving lab of 10+ machines (10 PCs, 2 MacBooks and 5 iPads) is where I safely break and rebuild infrastructure before it ever touches a production account. I use it as a private sandbox for Terraform and Azure scenarios — provisioning, tearing down and re-running the same patterns until they are boringly reliable — and as the target for deployment pipelines that ship my own apps and published material across several stacks.",
@@ -553,7 +553,7 @@ const I18N = {
     lab_c4_1: "Terraform & Azure (IaC scenarios)",
     lab_c4_2: "GitHub Actions deployment pipelines",
     lab_c4_3: "Cloudflare, Microsoft 365, Google Workspace",
-    lab_c4_4: "AI-assisted build & review workflows",
+    lab_c4_4: "Claude workflows & Cursor/agent builds on real projects",
     lab_diagram_aria: "Home lab architecture diagram",
     lab_svg_title: "Home lab: machines to Terraform/Azure and pipelines to apps",
     lab_svg_1a: "Home Lab",
@@ -569,7 +569,7 @@ const I18N = {
     lab_svg_5c: "into practice",
     lab_caption: "Architecture sketch — lab → Terraform/Azure + pipelines → own apps & material",
     studying_title: "Studying",
-    studying_body: "My current learning focus follows the roles above directly: deepening Azure infrastructure knowledge and expanding into AWS, Infrastructure as Code with Terraform, and modern service management with ITIL 4 — alongside running Microsoft 365 and Google Workspace environments end to end and getting faster/cleaner CI/CD releases with GitHub Actions and Cloudflare. On the AI tooling side, I use GitHub Copilot Pro and Gemini daily (plus other free-tier assistants), and I'm adding Claude to build more robust workflows and dedicated agents for different roles. It's less about collecting certificates and more about staying hands-on — testing new tooling in the home lab on real, working projects and folding what works back into day-to-day practice. Next challenge I'm setting for myself: building small-scale apps to solve my own everyday problems, likely using multiple AI agents in different roles (architect, coder, reviewer) working together rather than a single assistant doing everything.",
+    studying_body: "My current learning focus follows the roles above directly: deepening Azure infrastructure knowledge and expanding into AWS, Infrastructure as Code with Terraform, and modern service management with ITIL 4 — alongside running Microsoft 365 and Google Workspace environments end to end and getting faster/cleaner CI/CD releases with GitHub Actions and Cloudflare. AI is central, not a side note: daily Claude for repeatable workflows; Cursor Pro and coding agents on concrete projects in the home lab and public repos — the jobseeker kit, this portfolio, lab utilities — with me owning architecture, boundaries and review. GitHub Copilot Pro and Gemini in the IDE where they help. Less certificate collecting, more shipping and folding what works into day-job triage and delivery. Next stretch: more multi-agent patterns (architect, implementer, reviewer) on small apps that solve real everyday problems.",
     hobbies_title: "Hobbies",
     hobbies_1: "Music has been my hobby for 40 years — keyboards, percussion, vocals — fitted in between work and family. Studio time, iPad music apps (part of the same 5-iPad setup used for hands-on tech testing), standalone grooveboxes and samplers (MPC, SP). In my spare time I build Loopy Pro templates and Koala Sampler SoundSets and share them for free under the TheTemplateDude / TheTemplateDad project — a year-long, self-directed project combining content creation, technical build and publishing into one working whole.",
     hobbies_link: "→ Visit thetemplatedad.com — my artist profile",
@@ -617,7 +617,7 @@ const I18N = {
     p4: "Pragmaattinen, näyttöön perustuva julkaisujen ja toimitusketjujen hallinnointi: riippuvuuksien läpinäkyvyys ja ennustettava toteutus.",
     p5: "Yli 20 vuotta monialaisten engineering-tiimien johtamista ja mentorointia englanninkielisissä, monikulttuurisissa ympäristöissä.",
     p6: "Ihmisläheinen johtamistyyli: psykologinen turvallisuus, kasvua tukevat 1:1-keskustelut, coaching juniorista senioriin.",
-    p7: "Tekoälyavusteinen kehitys osana arkea — GitHub Copilot, GitHub Actions ja Cloudflare tehokkaaseen, moderniin CI/CD:hen.",
+    p7: "Tekoälyavusteinen kehitys päivittäin — päivittäinen Claude toistettaviin työnkulkuihin (analyysi, dokumentointi, toimituksen valmistelu); Cursor Pro ja koodausagentit julkaistuissa sivuprojekteissa (jobseeker-paketti, portfolio, lab-työkalut), arkkitehtuuri ja review omalla vastuulla; GitHub Copilot ja Gemini IDE:ssä tarpeen mukaan.",
     p8: "Legacy- ja modernien ympäristöjen siltaaminen ilman, että modernisointi pysäyttää päivittäisen työn.",
     p9: "Aito uteliaisuus teknologiaa kohtaan — uudet työkalut ja pinot kiinnostavat, ja opin mielelläni tulevilta kollegoilta yhtä lailla kuin johdan heitä.",
     p10: "Tekoälyavusteinen palvelu- ja tikettityö — päivittäinen Claude triageen, priorisointiin ja haavoittuvuuksien arviointiin aiempien tikettien ja uuden informaation pohjalta; Cursor Pro kotilabrassa syvempään työnkulkukokeiluun, kun rinnalla on kymmeniä asioita.",
@@ -642,7 +642,7 @@ const I18N = {
     work4_title: "Laajan CI/CD-arkkitehtuurin uudelleenjärjestely ja migraatio (Octopus Deploy)",
     work4_body: "Vastasin teknisestä koordinoinnista ja toteutuksesta mittavassa CI/CD-arkkitehtuurin uudistuksessa, jonka lopputulemana siirsimme kokonaisen tuoteperheen julkaisuputket onnistuneesti omaan, dedikoituun työtilaansa (Space) Octopus Deployssa. Hanke vaati merkittäviä muutoksia pakettien hallintaan, julkaisukonfiguraatioihin sekä kohdepalvelimien (Tentacle) arkkitehtuuriin. Työn tehostamiseksi kehitin keskitetyt automaatioskriptit Tentacle-agenttien rekisteröintiin. Koordinoin muutoksen läpiviennin usean eri projektin ja toimitusvastaavan kanssa, ja mentoroin samalla muiden tiimien DevOps-kehittäjiä uusien käytäntöjen omaksumisessa. Lopputuloksena saavutimme tuotteille oman, täysin itsenäisen ja turvallisen julkaisuympäristön, joka paransi hallittavuutta merkittävästi ilman asiakkaille näkyviä käyttökatkoja.",
     work5_title: "Jobseeker-pakettigeneraattori — henkilökohtaisesta yleiskäyttöiseksi",
-    work5_body: "Kehitän Python/Markdown-työkalua, joka tuottaa roolisisällöstä ja työpaikkailmoituksesta räätälöidyt CV-, saate-, suositus- ja haastatteluprep-PDF:t. Pino: konfiguroitavat moniroolilähteet, vain localhostiin sidottu Flask-UI, teemoitetut PDF:t headless Edge/Chromella, EN/FI sekä selkokieli/standard-ääni, Windows-/macOS-/Linux-käynnistimet. Tietoturva paikallistyökaluna: kuuntelu 127.0.0.1/::1, Markdown-includet vain repun sisällä, PDF-esikatselu rajoitettu käyttäjän Documents/jobseeker -kansioon — dokumentoitu generaattorin README:ssa. Omistan arkkitehtuurin ja reunaehdot; Cursor ja koodausagentit hoitavat iteraatiota. Yleistän sitä aktiivisesti henkilökohtaisesta käytöstä uudelleenkäytettäväksi, yleiskäyttöiseksi pakettigeneraattoriksi.",
+    work5_body: "Kehitän Python/Markdown-työkalua, joka tuottaa roolisisällöstä ja työpaikkailmoituksesta räätälöidyt CV-, saate-, suositus- ja haastatteluprep-PDF:t. Pino: konfiguroitavat moniroolilähteet, vain localhostiin sidottu Flask-UI, teemoitetut PDF:t headless Edge/Chromella, EN/FI sekä selkokieli/standard-ääni, Windows-/macOS-/Linux-käynnistimet. Tietoturva paikallistyökaluna: kuuntelu 127.0.0.1/::1, Markdown-includet vain repun sisällä, PDF-esikatselu rajoitettu käyttäjän Documents/jobseeker -kansioon — dokumentoitu generaattorin README:ssa. Omistan arkkitehtuurin ja reunaehdot; Claude työnkulkuun ja sisällön rakenteeseen, Cursor ja koodausagentit toteutukseen. Yleistän sitä aktiivisesti henkilökohtaisesta käytöstä uudelleenkäytettäväksi, yleiskäyttöiseksi pakettigeneraattoriksi.",
     work_confidentiality: "Yllä olevien esimerkkien lisäksi minulla on laaja kokemus useista teknisesti vaativista ja sensitiivisistä infrahankkeista. Kunnioitan nykyisen ja aiemman työnantajani tietoturvaa, enkä avaa Vismaan, Pinjaan tai asiakkaisiin liittyviä yksityiskohtia julkisesti. Haastatteluissa keskustelen näistä caseista mielelläni viitteellisesti – keskittyen omiin teknisiin valintoihini, arkkitehtuuriajatteluuni ja ongelmanratkaisuun.",
     lab_title: "Kotilabra",
     lab_intro: "Jatkuvasti kehittyvä yli 10 koneen labra (10 PC:tä, 2 MacBookia ja 5 iPadia) on paikka, jossa rikon ja rakennan infrastruktuuria turvallisesti ennen kuin se koskee tuotantotiliä. Käytän sitä yksityisenä sandboxina Terraform- ja Azure-skenaarioille — provisionointi, purku ja samojen mallien uudelleenajo kunnes ne ovat tylsän luotettavia — sekä kohteena deployment-putkille, joilla julkaisen omia sovelluksiani ja materiaalia useilla teknologioilla.",
@@ -658,7 +658,7 @@ const I18N = {
     lab_c4_1: "Terraform & Azure (IaC-skenaariot)",
     lab_c4_2: "GitHub Actions -deployment-putket",
     lab_c4_3: "Cloudflare, Microsoft 365, Google Workspace",
-    lab_c4_4: "Tekoälyavusteiset build- ja review-työnkulut",
+    lab_c4_4: "Claude-työnkulut ja Cursor/agentti-rakennus oikeissa projekteissa",
     lab_diagram_aria: "Kotilabran arkkitehtuurikaavio",
     lab_svg_title: "Kotilabra: koneet → Terraform/Azure ja putket sovelluksiin",
     lab_svg_1a: "Kotilabra",
@@ -674,7 +674,7 @@ const I18N = {
     lab_svg_5c: "käytäntöön",
     lab_caption: "Arkkitehtuuriluonnos — labra → Terraform/Azure + putket → omat sovellukset & materiaali",
     studying_title: "Opiskelu",
-    studying_body: "Nykyinen oppimisfokus seuraa suoraan yllä olevia rooleja: syvennän Azure-infrastruktuurin osaamista ja laajennan AWS:ään, Infrastructure as Codeen Terraformilla sekä moderniin palvelunhallintaan ITIL 4:llä — samalla kun pyöritän Microsoft 365- ja Google Workspace -ympäristöjä päästä päähän ja teen CI/CD-julkaisuista nopeampia ja siistimpiä GitHub Actionsilla ja Cloudflarella. Tekoälytyökaluissa käytän päivittäin GitHub Copilot Prota ja Geminiä (sekä muita ilmaisia apureita), ja lisään Claudea rakentaakseni vakaampia työnkulkuja ja eri rooleille omia agenteja. Kyse ei ole sertifikaattien keräämisestä vaan käytännön otteesta — testaan uusia työkaluja kotilabrassa oikeissa projekteissa ja siirrän toimivan osaksi arkea. Seuraava haasteeni: pienten sovellusten rakentaminen omiin arjen ongelmiin, todennäköisesti useilla tekoälyagenteilla eri rooleissa (arkkitehti, koodari, reviewer) yhdessä — ei yhdellä apurilla joka tekee kaiken.",
+    studying_body: "Nykyinen oppimisfokus seuraa suoraan yllä olevia rooleja: syvennän Azure-infrastruktuurin osaamista ja laajennan AWS:ään, Infrastructure as Codeen Terraformilla sekä moderniin palvelunhallintaan ITIL 4:llä — samalla kun pyöritän Microsoft 365- ja Google Workspace -ympäristöjä päästä päähän ja teen CI/CD-julkaisuista nopeampia ja siistimpiä GitHub Actionsilla ja Cloudflarella. Tekoäly on keskiössä: päivittäinen Claude toistettaviin työnkuluihin; Cursor Pro ja koodausagentit konkreettisissa projekteissa kotilabrassa ja julkisissa repoissa — jobseeker-paketti, tämä portfolio, lab-apuohjelmat — arkkitehtuuri, rajaukset ja review omalla vastuulla. GitHub Copilot Pro ja Gemini IDE:ssä tarpeen mukaan. Vähemmän sertifikaattien keräämistä, enemmän julkaisemista ja toimivien mallien siirtämistä päivätyön triageen ja toimitukseen. Seuraava askel: moniagenttimallit (arkkitehti, toteuttaja, reviewer) pienissä sovelluksissa, jotka ratkaisevat oikeita arjen ongelmia.",
     hobbies_title: "Harrastukset",
     hobbies_1: "Musiikki on ollut harrastukseni 40 vuotta — koskettimet, lyömäsoittimet, laulu — työn ja perheen väliin. Studiotaikaa, iPad-musiikkisovelluksia (osa samaa 5 iPadin setuppia teknisessä testauksessa), erillisiä grooveboxeja ja samplereita (MPC, SP). Vapaa-ajalla teen Loopy Pro -templateja ja Koala Sampler -SoundSetejä ja jaan niitä ilmaiseksi TheTemplateDude / TheTemplateDad -projektissa — vuoden mittainen, itseohjautuva projekti, jossa sisällöntuotanto, tekninen rakentaminen ja julkaisu muodostavat yhden kokonaisuuden.",
     hobbies_link: "→ Käy thetemplatedad.com — artistiprofiilini",
