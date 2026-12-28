@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'; frame-ancestors 'none'">
 <title>Aki Villa — About</title>
 <meta name="description" content="Aki Villa — Senior IT professional, team lead and hobbyist musician. About, principles, skills, studying focus and hobbies.">
 <style>
@@ -155,6 +156,7 @@
       <li data-i18n="p7">AI-assisted development as part of daily work — GitHub Copilot, GitHub Actions and Cloudflare for efficient, modern CI/CD.</li>
       <li data-i18n="p8">Comfortable bridging legacy and modern environments without letting modernization stall the day-to-day.</li>
       <li data-i18n="p9">Genuine curiosity about technology in general — quick to explore new tools and stacks, and just as glad to learn from future colleagues as to lead them.</li>
+      <li data-i18n="p10">AI-assisted service and ticket work — daily Claude for triage, prioritisation and vulnerability assessment from prior tickets and new context; Cursor Pro in the home lab for deeper workflow experiments when dozens of items run in parallel.</li>
     </ul>
   </section>
 
@@ -190,7 +192,11 @@
         a four-person cloud team, multiple customer accounts, and partner work
         with datacenter vendors. Security, patching, backup and vulnerability
         tickets across Azure, AWS and Google Cloud. The team grew in December
-        2026 with a new cloud specialist.
+        2026 with a new cloud specialist. AI-assisted project and ticket
+        management: daily Claude for service-manager triage and vulnerability
+        review grounded in earlier tickets and incoming information; Cursor Pro
+        in the home lab for heavier analysis — practical speed when juggling
+        dozens of parallel workstreams.
       </p>
     </div>
     <div class="role-card">
@@ -507,6 +513,7 @@ const I18N = {
     p7: "AI-assisted development as part of daily work — GitHub Copilot, GitHub Actions and Cloudflare for efficient, modern CI/CD.",
     p8: "Comfortable bridging legacy and modern environments without letting modernization stall the day-to-day.",
     p9: "Genuine curiosity about technology in general — quick to explore new tools and stacks, and just as glad to learn from future colleagues as to lead them.",
+    p10: "AI-assisted service and ticket work — daily Claude for triage, prioritisation and vulnerability assessment from prior tickets and new context; Cursor Pro in the home lab for deeper workflow experiments when dozens of items run in parallel.",
     testimonials_title: "What colleagues say",
     visma_rec: "An earlier reference from Visma warmly recommends me for demanding hands-on expert, architecture, and release work, and also for team-lead and manager responsibilities. Fuller references from managers, directors, and technical peers are available on request as a separate document.",
     testimonials_note: "From peer and team feedback gathered through a structured 1:1 goal-setting and feedback tool used with the team.",
@@ -518,7 +525,7 @@ const I18N = {
     q6: "“You're a good manager — you've supported me well in everything.”",
     work_title: "Selected work",
     work0_title: "Pinja Digital — Team Lead / Service Manager (managed cloud)",
-    work0_body: "From 1 September 2026, Team Lead / Service Manager at Pinja Digital Oy — a four-person cloud team, multiple customer accounts, and partner work with datacenter vendors. Security, patching, backup and vulnerability tickets across Azure, AWS and Google Cloud. The team grew in December 2026 with a new cloud specialist.",
+    work0_body: "From 1 September 2026, Team Lead / Service Manager at Pinja Digital Oy — a four-person cloud team, multiple customer accounts, and partner work with datacenter vendors. Security, patching, backup and vulnerability tickets across Azure, AWS and Google Cloud. The team grew in December 2026 with a new cloud specialist. AI-assisted project and ticket management: daily Claude for service-manager triage and vulnerability review grounded in earlier tickets and incoming information; Cursor Pro in the home lab for heavier analysis — practical speed when juggling dozens of parallel workstreams.",
     work1_title: "Invoicing platform: performance & reliability turnaround",
     work1_body: "Led the cross-functional response to a high-traffic financial invoicing web application suffering degraded performance under load. Coordinated fixes across application code, network/firewall configuration, and server session routing at the same time, rather than treating it as a single-layer fix. Built a shared measurement framework with the team so improvements could be verified with data, and kept management and customers informed throughout the effort. Result: a significant, measurable improvement in end-user experience and application performance.",
     work2_title: "SDOP toolchain integrations and CI/CD communication automation",
@@ -611,6 +618,7 @@ const I18N = {
     p7: "Tekoälyavusteinen kehitys osana arkea — GitHub Copilot, GitHub Actions ja Cloudflare tehokkaaseen, moderniin CI/CD:hen.",
     p8: "Legacy- ja modernien ympäristöjen siltaaminen ilman, että modernisointi pysäyttää päivittäisen työn.",
     p9: "Aito uteliaisuus teknologiaa kohtaan — uudet työkalut ja pinot kiinnostavat, ja opin mielelläni tulevilta kollegoilta yhtä lailla kuin johdan heitä.",
+    p10: "Tekoälyavusteinen palvelu- ja tikettityö — päivittäinen Claude triageen, priorisointiin ja haavoittuvuuksien arviointiin aiempien tikettien ja uuden informaation pohjalta; Cursor Pro kotilabrassa syvempään työnkulkukokeiluun, kun rinnalla on kymmeniä asioita.",
     testimonials_title: "Mitä kollegat sanovat",
     visma_rec: "Aiempi suositus Vismalta koskee vaativaa käytännön asiantuntija-, arkkitehtuuri- ja julkaisutyötä sekä tiiminvetäjä- ja esihenkilövastuita. Tarkemmat suositukset esimiehiltä, johtajilta ja teknisiltä kollegoilta saatavilla pyydettäessä erillisenä dokumenttina.",
     testimonials_note: "Vertais- ja tiimipalaute kerätty strukturoidulla 1:1-tavoite- ja palautetyökalulla tiimin kanssa.",
@@ -622,7 +630,7 @@ const I18N = {
     q6: "“Olet hyvä esihenkilö, olet tukenut hyvin kaikissa asioissa.”",
     work_title: "Valittuja töitä",
     work0_title: "Pinja Digital — Team Lead / Service Manager (hallitut pilvipalvelut)",
-    work0_body: "1.9.2026 alkaen Team Lead / Service Manager Pinja Digital Oy:ssä: neljän hengen cloud-tiimi, useita asiakkuuksia ja yhteistyö konesalitoimittajien kanssa. Tiketit tietoturvaan, päivityksiin, varmistuksiin ja haavoittuvuuksiin Azure-, AWS- ja Google Cloud -ympäristöissä. Tiimi vahvistui joulukuussa 2026 uudella cloud specialistilla.",
+    work0_body: "1.9.2026 alkaen Team Lead / Service Manager Pinja Digital Oy:ssä: neljän hengen cloud-tiimi, useita asiakkuuksia ja yhteistyö konesalitoimittajien kanssa. Tiketit tietoturvaan, päivityksiin, varmistuksiin ja haavoittuvuuksiin Azure-, AWS- ja Google Cloud -ympäristöissä. Tiimi vahvistui joulukuussa 2026 uudella cloud specialistilla. Tekoälyavusteinen projekti- ja tikettihallinta: päivittäinen Claude palvelupäällikön triageen ja haavoittuvuuksien arviointiin aiempien tikettien ja saadun informaation pohjalta; Cursor Pro kotilabrassa raskaampaan analyysiin — käytännön teho, kun rinnalla on kymmeniä rinnakkaisia asioita.",
     work1_title: "Laskutusalusta: suorituskyvyn ja luotettavuuden käänne",
     work1_body: "Johdin monialaista vastetta korkealiikenteiseen taloudelliseen laskutusweb-sovellukseen, jonka suorituskyky heikkeni kuormassa. Korjaukset sovittiin yhtä aikaa sovelluskoodiin, verkko-/palomuurikonfiguraatioon ja palvelimen istuntoreititykseen — ei yksitasoisena korjauksena. Rakensin tiimin kanssa yhteisen mittarikehikon, jotta parannukset voitiin todentaa datalla, ja pidin johdon sekä asiakkaat ajan tasalla. Tulos: merkittävä, mitattava parannus loppukäyttäjäkokemukseen ja sovelluksen suorituskykyyn.",
     work2_title: "SDOP-työkaluketjun integraatiot ja CI/CD-viestinnän automatisointi",
